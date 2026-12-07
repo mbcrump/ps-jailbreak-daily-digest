@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-06T22:56:38.470Z",
-  "runTimePacific": "12/06/2026, 14:56 PST",
-  "windowStartPacific": "12/05/2026, 14:56 PST",
-  "windowEndPacific": "12/06/2026, 14:56 PST",
+  "generatedAt": "2026-12-07T01:29:05.968Z",
+  "runTimePacific": "12/06/2026, 17:29 PST",
+  "windowStartPacific": "12/05/2026, 17:29 PST",
+  "windowEndPacific": "12/06/2026, 17:29 PST",
   "status": "complete",
   "youtube": {
     "latest": {
       "platform": "YouTube",
       "community": "PlayStation Hacks & Exploits | Michael Crump",
-      "title": "From Stock Switch 2 to Homebrew using CivSwitch (Complete Guide)",
-      "url": "https://www.youtube.com/watch?v=tjseTlrjb04",
-      "createdAt": "2026-12-06T19:50:01.000Z"
+      "title": "GTA 6 Custom Radio: VI-Patch 1.9.2 Fixes",
+      "url": "https://www.youtube.com/watch?v=yDuqBig5DWw",
+      "createdAt": "2026-12-06T23:00:08.000Z"
     },
     "latestHomebrewNews": {
       "platform": "YouTube",
@@ -39,7 +39,7 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "FULL BIDIRECTIONAL R/W on PS5 Firmware 14.22.",
-        "score": 208,
+        "score": 221,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ye5e8o/full_bidirectional_rw_on_ps5_firmware_1422/",
         "createdAt": "2026-12-06T08:43:50.000Z"
       },
@@ -47,7 +47,7 @@
         "platform": "Reddit",
         "community": "PS4Mods",
         "title": "GTA6 Played on PS4!",
-        "score": 123,
+        "score": 199,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yei04p/gta6_played_on_ps4/",
         "createdAt": "2026-12-06T19:10:23.000Z"
       },
@@ -55,15 +55,23 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Update for 14.xx : progress has been made",
-        "score": 102,
+        "score": 162,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yekk5r/update_for_14xx_progress_has_been_made/",
         "createdAt": "2026-12-06T20:58:51.000Z"
       },
       {
         "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "The members of this subreddit shit on legit devs like sonic or jordy while upvoting literal scams.",
+        "score": 92,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yem1tk/the_members_of_this_subreddit_shit_on_legit_devs/",
+        "createdAt": "2026-12-06T22:03:00.000Z"
+      },
+      {
+        "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "I got AMD's FSR 3 frame generation running on a jailbroken base PS5, and v1.0 is out (30 -> 60 fps, HDR, open source)",
-        "score": 63,
+        "score": 68,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1ye9u5d/i_got_amds_fsr_3_frame_generation_running_on_a/",
         "createdAt": "2026-12-06T13:14:58.000Z"
       },
@@ -71,7 +79,7 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Run Windows 11 on a Jailbroken PS5 (13.60 or lower)",
-        "score": 57,
+        "score": 67,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ye7c89/run_windows_11_on_a_jailbroken_ps5_1360_or_lower/",
         "createdAt": "2026-12-06T10:48:21.000Z"
       },
@@ -85,33 +93,25 @@
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "The members of this subreddit shit on legit devs like sonic or jordy while upvoting literal scams.",
-        "score": 53,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yem1tk/the_members_of_this_subreddit_shit_on_legit_devs/",
-        "createdAt": "2026-12-06T22:03:00.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "Random thoughts",
-        "score": 50,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ye1m1k/random_thoughts/",
-        "createdAt": "2026-12-06T04:59:05.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "Finally Have a Widescreen on PS5",
-        "score": 39,
+        "score": 55,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yegn6w/finally_have_a_widescreen_on_ps5/",
         "createdAt": "2026-12-06T18:14:14.000Z"
       },
       {
         "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "Random thoughts",
+        "score": 49,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ye1m1k/random_thoughts/",
+        "createdAt": "2026-12-06T04:59:05.000Z"
+      },
+      {
+        "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "PS4 Local Abliterated LLM model + Agent + PC Bridge for MCP Tools and Webclient",
-        "score": 38,
+        "score": 44,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yedj5u/ps4_local_abliterated_llm_model_agent_pc_bridge/",
         "createdAt": "2026-12-06T16:05:34.000Z"
       },
@@ -119,15 +119,31 @@
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "SpelunkrTv Port (SOON)",
-        "score": 37,
+        "score": 39,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1ye872h/spelunkrtv_port_soon/",
         "createdAt": "2026-12-06T11:42:46.000Z"
       },
       {
         "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "GTA VI unofficial VR Mod release date trailer",
+        "score": 36,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yenod1/gta_vi_unofficial_vr_mod_release_date_trailer/",
+        "createdAt": "2026-12-06T23:17:17.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "[Release] Dcord (aka ps5-discord) v0.8.2-alpha.1 is out: in-game overlay, voice while you play, Bluetooth & USB headsets, Go Live",
+        "score": 31,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yeiuy5/release_dcord_aka_ps5discord_v082alpha1_is_out/",
+        "createdAt": "2026-12-06T19:46:28.000Z"
+      },
+      {
+        "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "ViceTuner v2.1.0 - smoother 40->80 FrameGen, improved VRR LFC, lower camera latency, and full compatibility with other patches",
-        "score": 27,
+        "score": 28,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1ye730i/vicetuner_v210_smoother_4080_framegen_improved/",
         "createdAt": "2026-12-06T10:31:59.000Z"
       },
@@ -135,25 +151,9 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Black Myth: Wukong Now Works on PS5 With HAZE Mod Manager: Nexus Outfit Mods + Full In-Game Mod Menu | Update #7",
-        "score": 27,
+        "score": 28,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ye6rpe/black_myth_wukong_now_works_on_ps5_with_haze_mod/",
         "createdAt": "2026-12-06T10:11:58.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "[Question] Is getting a PS4 worth it in 2026?",
-        "score": 24,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1ydvdlw/question_is_getting_a_ps4_worth_it_in_2026/",
-        "createdAt": "2026-12-05T23:34:49.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "[Release] Dcord (aka ps5-discord) v0.8.2-alpha.1 is out: in-game overlay, voice while you play, Bluetooth & USB headsets, Go Live",
-        "score": 24,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yeiuy5/release_dcord_aka_ps5discord_v082alpha1_is_out/",
-        "createdAt": "2026-12-06T19:46:28.000Z"
       },
       {
         "platform": "Reddit",
@@ -165,27 +165,59 @@
       },
       {
         "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "[Release] Dcord (aka ps5-discord) v0.8.2-alpha.1 is out: in-game overlay, voice while you play, Bluetooth & USB headsets, Go Live",
+        "score": 21,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yeivdl/release_dcord_aka_ps5discord_v082alpha1_is_out/",
+        "createdAt": "2026-12-06T19:46:59.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "Would yall play gta 6 on ps4 even if it gives u 15 to 20 fps ?",
+        "score": 19,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yej89n/would_yall_play_gta_6_on_ps4_even_if_it_gives_u/",
+        "createdAt": "2026-12-06T20:01:45.000Z"
+      },
+      {
+        "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "Ps5Upload MCP Server : THANK YOU DEVS!",
-        "score": 15,
+        "score": 17,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1ye2s1p/ps5upload_mcp_server_thank_you_devs/",
         "createdAt": "2026-12-06T06:04:10.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "[Release] Dcord (aka ps5-discord) v0.8.2-alpha.1 is out: in-game overlay, voice while you play, Bluetooth & USB headsets, Go Live",
-        "score": 15,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yeivdl/release_dcord_aka_ps5discord_v082alpha1_is_out/",
-        "createdAt": "2026-12-06T19:46:59.000Z"
+        "title": "Might be dumb questions but here goes...",
+        "score": 17,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ye54j8/might_be_dumb_questions_but_here_goes/",
+        "createdAt": "2026-12-06T08:26:24.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "Might be dumb questions but here goes...",
-        "score": 14,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ye54j8/might_be_dumb_questions_but_here_goes/",
-        "createdAt": "2026-12-06T08:26:24.000Z"
+        "community": "ps4homebrew",
+        "title": "Garlic LLM runs Qwen3.5-9B on a jailbroken PS4, fully offline",
+        "score": 13,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1ye5sod/garlic_llm_runs_qwen359b_on_a_jailbroken_ps4/",
+        "createdAt": "2026-12-06T09:09:14.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "Breath of the wild ps4 crema i modded in my own linkle mod pack with outfits too",
+        "score": 13,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yeo0r4/breath_of_the_wild_ps4_crema_i_modded_in_my_own/",
+        "createdAt": "2026-12-06T23:33:42.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "SpelunkrTv Port Released (BETA)",
+        "score": 13,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yen4my/spelunkrtv_port_released_beta/",
+        "createdAt": "2026-12-06T22:52:28.000Z"
       },
       {
         "platform": "Reddit",
@@ -197,19 +229,11 @@
       },
       {
         "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "Garlic LLM runs Qwen3.5-9B on a jailbroken PS4, fully offline",
-        "score": 12,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1ye5sod/garlic_llm_runs_qwen359b_on_a_jailbroken_ps4/",
-        "createdAt": "2026-12-06T09:09:14.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "Would yall play gta 6 on ps4 even if it gives u 15 to 20 fps ?",
-        "score": 11,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yej89n/would_yall_play_gta_6_on_ps4_even_if_it_gives_u/",
-        "createdAt": "2026-12-06T20:01:45.000Z"
+        "community": "ps5homebrew",
+        "title": "Ff13 trilogy one ps5",
+        "score": 10,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yen01s/ff13_trilogy_one_ps5/",
+        "createdAt": "2026-12-06T22:46:32.000Z"
       },
       {
         "platform": "Reddit",
@@ -223,17 +247,9 @@
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "Hi everyone!  I just released Submarine Titans (Ellipse Studios, 2000) as a native PlayStation 4 static x86-32 recompilation using the zero-copyright EutherPort  installer pipeline (plus a native Linux Wayland target).",
-        "score": 9,
+        "score": 8,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yecssw/hi_everyone_i_just_released_submarine_titans/",
         "createdAt": "2026-12-06T15:34:32.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "EtaHEN vs. OnionHEN & Storage Options",
-        "score": 9,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ye2opg/etahen_vs_onionhen_storage_options/",
-        "createdAt": "2026-12-06T05:59:25.000Z"
       },
       {
         "platform": "Reddit",
@@ -245,11 +261,27 @@
       },
       {
         "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Would yall play gta 6 on ps 4 even if it gives u 15 to 20 fps?",
+        "community": "PS5_Jailbreak",
+        "title": "EtaHEN vs. OnionHEN & Storage Options",
         "score": 7,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yej6ll/would_yall_play_gta_6_on_ps_4_even_if_it_gives_u/",
-        "createdAt": "2026-12-06T20:00:17.000Z"
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ye2opg/etahen_vs_onionhen_storage_options/",
+        "createdAt": "2026-12-06T05:59:25.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "How can I remove this news tile on my PS5? I have nanodns, on 13.60. If I try to unfollow or select it I just get an error - can't connect to PlayStation network.",
+        "score": 7,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yeiddi/how_can_i_remove_this_news_tile_on_my_ps5_i_have/",
+        "createdAt": "2026-12-06T19:25:49.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "What’s Wring",
+        "score": 7,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yehvhr/whats_wring/",
+        "createdAt": "2026-12-06T19:05:02.000Z"
       },
       {
         "platform": "Reddit",
@@ -261,27 +293,11 @@
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "Family Proofing network settings - DNS Hosts & Firewall rules",
-        "score": 6,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ydxc2a/family_proofing_network_settings_dns_hosts/",
-        "createdAt": "2026-12-06T01:09:40.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "LittleBigPlanet",
-        "score": 6,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ydwtto/littlebigplanet/",
-        "createdAt": "2026-12-06T00:43:50.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "PS4Mods",
-        "title": "What’s Wring",
+        "title": "Would yall play gta 6 on ps 4 even if it gives u 15 to 20 fps?",
         "score": 6,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yehvhr/whats_wring/",
-        "createdAt": "2026-12-06T19:05:02.000Z"
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yej6ll/would_yall_play_gta_6_on_ps_4_even_if_it_gives_u/",
+        "createdAt": "2026-12-06T20:00:17.000Z"
       },
       {
         "platform": "Reddit",
@@ -293,25 +309,9 @@
       },
       {
         "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Download speed",
-        "score": 5,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1ye4z02/download_speed/",
-        "createdAt": "2026-12-06T08:16:37.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Any other websites like superpsx because it gets corrupted everytime and shows an errror",
-        "score": 5,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1ye1v29/any_other_websites_like_superpsx_because_it_gets/",
-        "createdAt": "2026-12-06T05:12:09.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "making my way trough Secret Stash latest beta!",
-        "score": 4,
+        "score": 5,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yedl24/making_my_way_trough_secret_stash_latest_beta/",
         "createdAt": "2026-12-06T16:07:41.000Z"
       },
@@ -326,18 +326,26 @@
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "How can I remove this news tile on my PS5? I have nanodns, on 13.60. If I try to unfollow or select it I just get an error - can't connect to PlayStation network.",
+        "title": "Y2JB not loading",
         "score": 4,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yeiddi/how_can_i_remove_this_news_tile_on_my_ps5_i_have/",
-        "createdAt": "2026-12-06T19:25:49.000Z"
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yeclt4/y2jb_not_loading/",
+        "createdAt": "2026-12-06T15:26:15.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "Turning off ps4 controller led light",
-        "score": 3,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1ye8bne/turning_off_ps4_controller_led_light/",
-        "createdAt": "2026-12-06T11:50:38.000Z"
+        "community": "PS4Mods",
+        "title": "Playfine issue on ps4",
+        "score": 4,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1ye8th3/playfine_issue_on_ps4/",
+        "createdAt": "2026-12-06T12:19:44.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "Download speed",
+        "score": 4,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1ye4z02/download_speed/",
+        "createdAt": "2026-12-06T08:16:37.000Z"
       },
       {
         "platform": "Reddit",
@@ -357,19 +365,27 @@
       },
       {
         "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Playfine issue on ps4",
+        "community": "ps5homebrew",
+        "title": "Official PS5 UI Icon Background",
         "score": 3,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1ye8th3/playfine_issue_on_ps4/",
-        "createdAt": "2026-12-06T12:19:44.000Z"
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yeczd1/official_ps5_ui_icon_background/",
+        "createdAt": "2026-12-06T15:42:26.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "Any other websites like superpsx because it gets corrupted everytime and shows an errror",
+        "score": 3,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1ye1v29/any_other_websites_like_superpsx_because_it_gets/",
+        "createdAt": "2026-12-06T05:12:09.000Z"
       },
       {
         "platform": "Reddit",
         "community": "ps4homebrew",
-        "title": "Sonic unleashed laggy gameplay ps4",
+        "title": "Turning off ps4 controller led light",
         "score": 2,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1ye8qml/sonic_unleashed_laggy_gameplay_ps4/",
-        "createdAt": "2026-12-06T12:15:05.000Z"
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1ye8bne/turning_off_ps4_controller_led_light/",
+        "createdAt": "2026-12-06T11:50:38.000Z"
       },
       {
         "platform": "Reddit",
@@ -398,10 +414,10 @@
       {
         "platform": "Reddit",
         "community": "ps5homebrew",
-        "title": "Official PS5 UI Icon Background",
+        "title": "Backed up real psn to jailbroken PS5, should i transfer to a new user?",
         "score": 2,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yeczd1/official_ps5_ui_icon_background/",
-        "createdAt": "2026-12-06T15:42:26.000Z"
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yei01u/backed_up_real_psn_to_jailbroken_ps5_should_i/",
+        "createdAt": "2026-12-06T19:10:17.000Z"
       },
       {
         "platform": "Reddit",
@@ -426,22 +442,6 @@
         "score": 2,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1ye8661/outer_wilds/",
         "createdAt": "2026-12-06T11:41:11.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "Run Windows 11 on a Jailbroken PS5 (13.60 or lower)",
-        "score": 2,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1ye7vjy/run_windows_11_on_a_jailbroken_ps5_1360_or_lower/",
-        "createdAt": "2026-12-06T11:22:08.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "Having trouble with downloading homebrew where it involves “captcha sites” where it’s suppose to auto grab the link and start downloading on certain stores.",
-        "score": 2,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1ydws5m/having_trouble_with_downloading_homebrew_where_it/",
-        "createdAt": "2026-12-06T00:41:21.000Z"
       },
       {
         "platform": "Reddit",
@@ -520,7 +520,7 @@
       "platform": "Reddit",
       "community": "PS5_Jailbreak",
       "title": "FULL BIDIRECTIONAL R/W on PS5 Firmware 14.22.",
-      "score": 208,
+      "score": 221,
       "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ye5e8o/full_bidirectional_rw_on_ps5_firmware_1422/",
       "createdAt": "2026-12-06T08:43:50.000Z"
     },
@@ -529,7 +529,7 @@
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "PS4 Local Abliterated LLM model + Agent + PC Bridge for MCP Tools and Webclient",
-        "score": 38,
+        "score": 44,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yedj5u/ps4_local_abliterated_llm_model_agent_pc_bridge/",
         "createdAt": "2026-12-06T16:05:34.000Z"
       },
@@ -537,7 +537,7 @@
         "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "I got AMD's FSR 3 frame generation running on a jailbroken base PS5, and v1.0 is out (30 -> 60 fps, HDR, open source)",
-        "score": 63,
+        "score": 68,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1ye9u5d/i_got_amds_fsr_3_frame_generation_running_on_a/",
         "createdAt": "2026-12-06T13:14:58.000Z"
       },
@@ -545,7 +545,7 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "FULL BIDIRECTIONAL R/W on PS5 Firmware 14.22.",
-        "score": 208,
+        "score": 221,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ye5e8o/full_bidirectional_rw_on_ps5_firmware_1422/",
         "createdAt": "2026-12-06T08:43:50.000Z"
       },
@@ -555,7 +555,7 @@
         "platform": "Reddit",
         "community": "PS4Mods",
         "title": "GTA6 Played on PS4!",
-        "score": 123,
+        "score": 199,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yei04p/gta6_played_on_ps4/",
         "createdAt": "2026-12-06T19:10:23.000Z"
       }
