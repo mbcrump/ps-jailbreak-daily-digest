@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T02:08:09.292Z",
-  "runTimePacific": "12/08/2026, 18:08 PST",
-  "windowStartPacific": "12/07/2026, 18:08 PST",
-  "windowEndPacific": "12/08/2026, 18:08 PST",
+  "generatedAt": "2026-12-09T04:18:13.629Z",
+  "runTimePacific": "12/08/2026, 20:18 PST",
+  "windowStartPacific": "12/07/2026, 20:18 PST",
+  "windowEndPacific": "12/08/2026, 20:18 PST",
   "status": "partial",
   "youtube": {
     "latest": {
@@ -32,32 +32,32 @@
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "FSR4 in GTA VI on a base PS5: 1080p → 1440p in ~2.2 ms, alongside frame gen (fork of ps5-mvfg)",
-        "score": 188,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yfs26b/fsr4_in_gta_vi_on_a_base_ps5_1080p_1440p_in_22_ms/",
-        "createdAt": "2026-12-08T08:13:16.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "14.40 is now fully complete",
-        "score": 158,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ygcsyq/1440_is_now_fully_complete/",
-        "createdAt": "2026-12-09T00:28:17.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS5_Jailbreak",
         "title": "PS5 14.40 FW",
-        "score": 144,
+        "score": 237,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ygcudn/ps5_1440_fw/",
         "createdAt": "2026-12-09T00:30:12.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
+        "title": "14.40 is now fully complete",
+        "score": 230,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ygcsyq/1440_is_now_fully_complete/",
+        "createdAt": "2026-12-09T00:28:17.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "FSR4 in GTA VI on a base PS5: 1080p → 1440p in ~2.2 ms, alongside frame gen (fork of ps5-mvfg)",
+        "score": 192,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yfs26b/fsr4_in_gta_vi_on_a_base_ps5_1080p_1440p_in_22_ms/",
+        "createdAt": "2026-12-08T08:13:16.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
         "title": "PS5 WebKit & YouTube Jailbreak now work Fully Offline (13.60 or lower)",
-        "score": 131,
+        "score": 130,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yfo3ke/ps5_webkit_youtube_jailbreak_now_work_completely/",
         "createdAt": "2026-12-08T04:25:47.000Z"
       },
@@ -71,41 +71,25 @@
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "Kstuff NG still has problems on 13.60",
-        "score": 100,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yfndkm/kstuff_ng_still_has_problems_on_1360/",
-        "createdAt": "2026-12-08T03:48:46.000Z"
+        "community": "ps5homebrew",
+        "title": "14.40 fully jacked with FPKG support!",
+        "score": 98,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yge1ia/1440_fully_jacked_with_fpkg_support/",
+        "createdAt": "2026-12-09T01:30:58.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "GTA6 Remote Engine Start – start your car from a distance with the key fob and the real starter (PS5 XML patch, works with VI-Patch)",
-        "score": 62,
+        "score": 87,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ygc4ld/gta6_remote_engine_start_start_your_car_from_a/",
         "createdAt": "2026-12-08T23:59:07.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "The latest test build of ps5-mvfg enables the PC Settings menu",
-        "score": 52,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ygbvv2/the_latest_test_build_of_ps5mvfg_enables_the_pc/",
-        "createdAt": "2026-12-08T23:46:59.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "Working on custom per-title platform badges (PS1, PS2, Switch, Steam, etc.)",
-        "score": 44,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yg62e1/working_on_custom_pertitle_platform_badges_ps1/",
-        "createdAt": "2026-12-08T19:30:06.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "Echo stretch appreciating mansour for rewriting ksuff on PS5 14.40",
-        "score": 44,
+        "title": "Echo stretch appreciating Mansour for rewriting ksuff on PS5 14.40",
+        "score": 87,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ygdu9m/echo_stretch_appreciating_mansour_for_rewriting/",
         "createdAt": "2026-12-09T01:20:37.000Z"
       },
@@ -113,15 +97,31 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "It looks like Echo and everyone else managed to defeat Kstuff!",
-        "score": 42,
+        "score": 72,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ygdr3w/it_looks_like_echo_and_everyone_else_managed_to/",
         "createdAt": "2026-12-09T01:16:02.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
+        "title": "The latest test build of ps5-mvfg enables the PC Settings menu",
+        "score": 64,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ygbvv2/the_latest_test_build_of_ps5mvfg_enables_the_pc/",
+        "createdAt": "2026-12-08T23:46:59.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "Working on custom per-title platform badges (PS1, PS2, Switch, Steam, etc.)",
+        "score": 47,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yg62e1/working_on_custom_pertitle_platform_badges_ps1/",
+        "createdAt": "2026-12-08T19:30:06.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
         "title": "Now that we have an offline JB, are you going to keep your console disconnected?",
-        "score": 41,
+        "score": 42,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yg4996/now_that_we_have_an_offline_jb_are_you_going_to/",
         "createdAt": "2026-12-08T18:17:32.000Z"
       },
@@ -129,7 +129,7 @@
         "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "Prospero-SK-LSFG – All-in-one frame generation payload for GTA VI on PS5",
-        "score": 39,
+        "score": 41,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yg5ust/prosperosklsfg_allinone_frame_generation_payload/",
         "createdAt": "2026-12-08T19:21:15.000Z"
       },
@@ -137,9 +137,25 @@
         "platform": "Reddit",
         "community": "PS4Mods",
         "title": "Jailbreak Ban",
-        "score": 32,
+        "score": 33,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yfupho/jailbreak_ban/",
         "createdAt": "2026-12-08T11:02:24.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "Just bought a ps5 on firmware 9.60 Help",
+        "score": 26,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yfurkd/just_bought_a_ps5_on_firmware_960_help/",
+        "createdAt": "2026-12-08T11:06:06.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "What’s the problem? I launch the game, and a minute later, this happens.",
+        "score": 26,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yg03h7/whats_the_problem_i_launch_the_game_and_a_minute/",
+        "createdAt": "2026-12-08T15:31:46.000Z"
       },
       {
         "platform": "Reddit",
@@ -151,27 +167,19 @@
       },
       {
         "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "Just bought a ps5 on firmware 9.60 Help",
-        "score": 23,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yfurkd/just_bought_a_ps5_on_firmware_960_help/",
-        "createdAt": "2026-12-08T11:06:06.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "What’s the problem? I launch the game, and a minute later, this happens.",
-        "score": 23,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yg03h7/whats_the_problem_i_launch_the_game_and_a_minute/",
-        "createdAt": "2026-12-08T15:31:46.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Prospero-SK-LSFG – All-in-one frame generation payload for GTA VI on PS5",
-        "score": 19,
+        "score": 21,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yg63pw/prosperosklsfg_allinone_frame_generation_payload/",
         "createdAt": "2026-12-08T19:31:34.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "I made this playtime tracker for PS4",
+        "score": 18,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1ygbget/made_this_playtime_tracker_for_ps4/",
+        "createdAt": "2026-12-08T23:26:04.000Z"
       },
       {
         "platform": "Reddit",
@@ -183,17 +191,9 @@
       },
       {
         "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "I made this playtime tracker for PS4",
-        "score": 16,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1ygbget/made_this_playtime_tracker_for_ps4/",
-        "createdAt": "2026-12-08T23:26:04.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "Just found GHOST VR What an app. The ultimate VR gamers dream.",
-        "score": 16,
+        "score": 17,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yfyjq3/just_found_ghost_vr_what_an_app_the_ultimate_vr/",
         "createdAt": "2026-12-08T14:25:20.000Z"
       },
@@ -201,7 +201,7 @@
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "Dark Messiah for PS4 — EutherPort 0.05 playtest release",
-        "score": 13,
+        "score": 14,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yg93x3/dark_messiah_for_ps4_eutherport_005_playtest/",
         "createdAt": "2026-12-08T21:40:00.000Z"
       },
@@ -209,17 +209,49 @@
         "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "Modern Warfare 2 (2009) multiplayer as a native PS5 homebrew app with 4-player split screen. Source only: build it from your own Xbox 360 disc. A port of PaulCombal/mw2-recompiled.",
-        "score": 9,
+        "score": 12,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yg1a3j/modern_warfare_2_2009_multiplayer_as_a_native_ps5/",
         "createdAt": "2026-12-08T16:19:39.000Z"
       },
       {
         "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "WTF aren't Sonic and Jordy scammers according to some folks here? Why are they doing so much good and working on making kstuff work for people on 14.xx? Weird...",
+        "score": 11,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ygfexs/wtf_arent_sonic_and_jordy_scammers_according_to/",
+        "createdAt": "2026-12-09T02:42:20.000Z"
+      },
+      {
+        "platform": "Reddit",
         "community": "PS4Mods",
         "title": "Why is PS4 downloads so slow",
-        "score": 8,
+        "score": 9,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yfqt11/why_is_ps4_downloads_so_slow/",
         "createdAt": "2026-12-08T06:56:54.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "Windows on ps5",
+        "score": 8,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yg5m1i/windows_on_ps5/",
+        "createdAt": "2026-12-08T19:11:39.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "GTA weather fix wont fix",
+        "score": 8,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yfybfu/gta_weather_fix_wont_fix/",
+        "createdAt": "2026-12-08T14:14:59.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "Made this playtime activity tracker cause there wasn't a good one for PS4",
+        "score": 7,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1ygbeqp/made_this_playtime_activity_tracker_cause_there/",
+        "createdAt": "2026-12-08T23:23:47.000Z"
       },
       {
         "platform": "Reddit",
@@ -232,14 +264,6 @@
       {
         "platform": "Reddit",
         "community": "ps5homebrew",
-        "title": "GTA weather fix wont fix",
-        "score": 6,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yfybfu/gta_weather_fix_wont_fix/",
-        "createdAt": "2026-12-08T14:14:59.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
         "title": "ItsJokerZz/nexHEN: A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
         "score": 6,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yfvqf7/itsjokerzznexhen_a_homebrew_enabler_for_ps4_and/",
@@ -248,18 +272,10 @@
       {
         "platform": "Reddit",
         "community": "ps5homebrew",
-        "title": "PS5 on 1080p TV",
+        "title": "Is ps5 online jailbreaking down?",
         "score": 6,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yfleaw/ps5_on_1080p_tv/",
-        "createdAt": "2026-12-08T02:11:50.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "My auto loader stopped working randomly 11.60",
-        "score": 6,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yg3anv/my_auto_loader_stopped_working_randomly_1160/",
-        "createdAt": "2026-12-08T17:39:51.000Z"
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1ygelh5/is_ps5_online_jailbreaking_down/",
+        "createdAt": "2026-12-09T02:00:26.000Z"
       },
       {
         "platform": "Reddit",
@@ -271,25 +287,17 @@
       },
       {
         "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Made this playtime activity tracker cause there wasn't a good one for PS4",
-        "score": 6,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1ygbeqp/made_this_playtime_activity_tracker_cause_there/",
-        "createdAt": "2026-12-08T23:23:47.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps5homebrew",
-        "title": "Windows on ps5",
+        "title": "My auto loader stopped working randomly 11.60",
         "score": 5,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yg5m1i/windows_on_ps5/",
-        "createdAt": "2026-12-08T19:11:39.000Z"
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yg3anv/my_auto_loader_stopped_working_randomly_1160/",
+        "createdAt": "2026-12-08T17:39:51.000Z"
       },
       {
         "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "Does anyone have a dump of the PS5 system UI (shellui / UI assets)?",
-        "score": 4,
+        "score": 5,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yfud0u/does_anyone_have_a_dump_of_the_ps5_system_ui/",
         "createdAt": "2026-12-08T10:40:38.000Z"
       },
@@ -304,10 +312,26 @@
       {
         "platform": "Reddit",
         "community": "ps5homebrew",
+        "title": "Best Move? PS5 5.10",
+        "score": 3,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yge0hn/best_move_ps5_510/",
+        "createdAt": "2026-12-09T01:29:40.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
         "title": "Just found GHOST VR What an app. The ultimate VR gamers dream.",
         "score": 3,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yg5ky9/just_found_ghost_vr_what_an_app_the_ultimate_vr/",
         "createdAt": "2026-12-08T19:10:28.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "The fun of Burning Games on to a disc",
+        "score": 3,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1ygdbsd/the_fun_of_burning_games_on_to_a_disc/",
+        "createdAt": "2026-12-09T00:54:13.000Z"
       },
       {
         "platform": "Reddit",
@@ -340,30 +364,6 @@
         "score": 2,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yfwn2t/how_to_selfhost_webkit/",
         "createdAt": "2026-12-08T12:53:59.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "The fun of Burning Games on to a disc",
-        "score": 2,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1ygdbsd/the_fun_of_burning_games_on_to_a_disc/",
-        "createdAt": "2026-12-09T00:54:13.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "Fc 27 any patch for 60fps menu for fat and slim?",
-        "score": 2,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yg00ce/fc_27_any_patch_for_60fps_menu_for_fat_and_slim/",
-        "createdAt": "2026-12-08T15:28:15.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "How to install backport into a pkg / fpkg file without unpacking / repacking",
-        "score": 2,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yfub03/how_to_install_backport_into_a_pkg_fpkg_file/",
-        "createdAt": "2026-12-08T10:37:05.000Z"
       },
       {
         "platform": "Reddit",
@@ -448,6 +448,14 @@
       {
         "platform": "Reddit",
         "community": "ps4homebrew",
+        "title": "What’s a better fw? 13.52 or 11.50? I do have 11.50",
+        "score": 1,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yg642q/whats_a_better_fw_1352_or_1150_i_do_have_1150/",
+        "createdAt": "2026-12-08T19:31:58.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
         "title": "Xcloud4",
         "score": 1,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yft6wm/xcloud4/",
@@ -455,11 +463,11 @@
       },
       {
         "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "Has anyone actually effectively used Apollo's inbuilt hex editor? If so, can you explain to me how I might do it?",
+        "community": "PS4Mods",
+        "title": "Left4dead 2 Mods",
         "score": 1,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yfp1y3/has_anyone_actually_effectively_used_apollos/",
-        "createdAt": "2026-12-08T05:16:45.000Z"
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yggqun/left4dead_2_mods/",
+        "createdAt": "2026-12-09T03:53:45.000Z"
       },
       {
         "platform": "Reddit",
@@ -500,48 +508,40 @@
         "score": 1,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yg1e16/infinitykkj_store_not_working_on_ps4_pro_fw_1402/",
         "createdAt": "2026-12-08T16:24:06.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Does anyone know if the God of War Ragnarok on the Null store is the English version ?",
-        "score": 1,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yg0wrf/does_anyone_know_if_the_god_of_war_ragnarok_on/",
-        "createdAt": "2026-12-08T16:05:09.000Z"
       }
     ],
     "topOverall": {
       "platform": "Reddit",
       "community": "PS5_Jailbreak",
-      "title": "FSR4 in GTA VI on a base PS5: 1080p → 1440p in ~2.2 ms, alongside frame gen (fork of ps5-mvfg)",
-      "score": 188,
-      "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yfs26b/fsr4_in_gta_vi_on_a_base_ps5_1080p_1440p_in_22_ms/",
-      "createdAt": "2026-12-08T08:13:16.000Z"
+      "title": "PS5 14.40 FW",
+      "score": 237,
+      "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ygcudn/ps5_1440_fw/",
+      "createdAt": "2026-12-09T00:30:12.000Z"
     },
     "topByCommunity": {
       "ps4homebrew": {
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "I made this playtime tracker for PS4",
-        "score": 16,
+        "score": 18,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1ygbget/made_this_playtime_tracker_for_ps4/",
         "createdAt": "2026-12-08T23:26:04.000Z"
       },
       "ps5homebrew": {
         "platform": "Reddit",
         "community": "ps5homebrew",
-        "title": "Prospero-SK-LSFG – All-in-one frame generation payload for GTA VI on PS5",
-        "score": 39,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yg5ust/prosperosklsfg_allinone_frame_generation_payload/",
-        "createdAt": "2026-12-08T19:21:15.000Z"
+        "title": "14.40 fully jacked with FPKG support!",
+        "score": 98,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yge1ia/1440_fully_jacked_with_fpkg_support/",
+        "createdAt": "2026-12-09T01:30:58.000Z"
       },
       "PS5_Jailbreak": {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "FSR4 in GTA VI on a base PS5: 1080p → 1440p in ~2.2 ms, alongside frame gen (fork of ps5-mvfg)",
-        "score": 188,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yfs26b/fsr4_in_gta_vi_on_a_base_ps5_1080p_1440p_in_22_ms/",
-        "createdAt": "2026-12-08T08:13:16.000Z"
+        "title": "PS5 14.40 FW",
+        "score": 237,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ygcudn/ps5_1440_fw/",
+        "createdAt": "2026-12-09T00:30:12.000Z"
       },
       "PS4Hacks2": null,
       "PS4Jailbreak": null,
@@ -549,7 +549,7 @@
         "platform": "Reddit",
         "community": "PS4Mods",
         "title": "Jailbreak Ban",
-        "score": 32,
+        "score": 33,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yfupho/jailbreak_ban/",
         "createdAt": "2026-12-08T11:02:24.000Z"
       }
@@ -593,7 +593,7 @@
         "platform": "Bluesky",
         "community": "following:MrMario2011",
         "title": "Upcoming ModChat leak.",
-        "score": 9,
+        "score": 10,
         "url": "https://bsky.app/profile/mrmario2011.com/post/3n46m7gh5mc2n",
         "createdAt": "2026-12-08T19:42:28.543Z",
         "key": "at://did:plc:ctp7mtxklyh4h4k57ly2rgk3/app.bsky.feed.post/3n46m7gh5mc2n:bafyreifak2dqypr52msd3az7bo3wfianpqbqwg4bji77e5kmysnylxw7c4"
@@ -602,7 +602,7 @@
         "platform": "Bluesky",
         "community": "following:dravszoo.bsky.social",
         "title": "➭ Rest mode works perfectly with Kstuff-NG v1.04 TEST on PS5 7.01 [Game FPKG] 🧐",
-        "score": 7,
+        "score": 8,
         "url": "https://bsky.app/profile/dravszoo.bsky.social/post/3n45wjfxpbs2t",
         "createdAt": "2026-12-08T13:14:22.040Z",
         "key": "at://did:plc:6zbijuxht2yrnxztqwnprcm7/app.bsky.feed.post/3n45wjfxpbs2t:bafyreicyqxlhpzy6sry3wocp7pgjfjyjluszqiuexbe26hesirjr6f7d2m"
@@ -621,7 +621,7 @@
       "platform": "Bluesky",
       "community": "following:MrMario2011",
       "title": "Upcoming ModChat leak.",
-      "score": 9,
+      "score": 10,
       "url": "https://bsky.app/profile/mrmario2011.com/post/3n46m7gh5mc2n",
       "createdAt": "2026-12-08T19:42:28.543Z",
       "key": "at://did:plc:ctp7mtxklyh4h4k57ly2rgk3/app.bsky.feed.post/3n46m7gh5mc2n:bafyreifak2dqypr52msd3az7bo3wfianpqbqwg4bji77e5kmysnylxw7c4"
