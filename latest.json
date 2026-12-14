@@ -1,17 +1,11 @@
 {
-  "generatedAt": "2026-12-14T06:45:27.675Z",
-  "runTimePacific": "12/13/2026, 22:45 PST",
-  "windowStartPacific": "12/12/2026, 22:45 PST",
-  "windowEndPacific": "12/13/2026, 22:45 PST",
+  "generatedAt": "2026-12-14T08:45:08.547Z",
+  "runTimePacific": "12/14/2026, 00:45 PST",
+  "windowStartPacific": "12/13/2026, 00:45 PST",
+  "windowEndPacific": "12/14/2026, 00:45 PST",
   "status": "complete",
   "youtube": {
-    "latest": {
-      "platform": "YouTube",
-      "community": "Console Hacks & Homebrew | Michael Crump",
-      "title": "PlayStation Homebrew News (Windows 11 on PS5, nexHEN 1.10 & Private GoldHEN 14.04 Build)",
-      "url": "https://www.youtube.com/watch?v=OOrBvniJQNE",
-      "createdAt": "2026-12-14T00:20:56.000Z"
-    },
+    "latest": null,
     "latestHomebrewNews": {
       "platform": "YouTube",
       "community": "Console Hacks & Homebrew | Michael Crump",
@@ -24,7 +18,7 @@
       {
         "name": "YouTube RSS",
         "ok": true,
-        "count": 2
+        "count": 1
       },
       {
         "name": "YouTube Homebrew News",
@@ -39,47 +33,47 @@
         "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "GTA 6 ONLINE IS HERE!",
-        "score": 172,
+        "score": 214,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yk9ug1/gta_6_online_is_here/",
         "createdAt": "2026-12-14T00:43:12.000Z"
       },
       {
         "platform": "Reddit",
         "community": "ps4homebrew",
-        "title": "BetterWifi v1.00",
-        "score": 160,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yjr5vp/betterwifi_v100/",
-        "createdAt": "2026-12-13T09:35:51.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps4homebrew",
         "title": "Nintendo Switch on PlayStation 4?! A First Look 🎮",
-        "score": 152,
+        "score": 174,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yk7svr/nintendo_switch_on_playstation_4_a_first_look/",
         "createdAt": "2026-12-13T23:05:16.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "Prospero Sender Ultra .57, New speed records, Avg 1740MBps, fastest package installer, stream install a 212GB pkg game in 4 minutes.",
-        "score": 150,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yk3hjm/prospero_sender_ultra_57_new_speed_records_avg/",
-        "createdAt": "2026-12-13T19:47:09.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "GTA 4 on PS4 😍😍😍",
-        "score": 144,
+        "score": 172,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yk6lb5/gta_4_on_ps4/",
         "createdAt": "2026-12-13T22:07:13.000Z"
       },
       {
         "platform": "Reddit",
         "community": "ps4homebrew",
+        "title": "BetterWifi v1.00",
+        "score": 157,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yjr5vp/betterwifi_v100/",
+        "createdAt": "2026-12-13T09:35:51.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "Prospero Sender Ultra .57, New speed records, Avg 1740MBps, fastest package installer, stream install a 212GB pkg game in 4 minutes.",
+        "score": 151,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yk3hjm/prospero_sender_ultra_57_new_speed_records_avg/",
+        "createdAt": "2026-12-13T19:47:09.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
         "title": "Super Mario Sunshine GameCube Port on PS4",
-        "score": 124,
+        "score": 128,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yk47jf/super_mario_sunshine_gamecube_port_on_ps4/",
         "createdAt": "2026-12-13T20:18:14.000Z"
       },
@@ -87,9 +81,17 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Update",
-        "score": 93,
+        "score": 97,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yk1s0t/update/",
         "createdAt": "2026-12-13T18:32:59.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "Tutorial: Install Longshot Oberon v3.3.0",
+        "score": 76,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ykblr1/tutorial_install_longshot_oberon_v330/",
+        "createdAt": "2026-12-14T02:16:28.000Z"
       },
       {
         "platform": "Reddit",
@@ -102,40 +104,32 @@
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "Tutorial: Install Longshot Oberon v3.3.0",
-        "score": 62,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ykblr1/tutorial_install_longshot_oberon_v330/",
-        "createdAt": "2026-12-14T02:16:28.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS5_Jailbreak",
         "title": "100+ million PS5s sold... how many of us are actually jailbroken? Thousands or millions?",
-        "score": 39,
+        "score": 41,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yk32ll/100_million_ps5s_sold_how_many_of_us_are_actually/",
         "createdAt": "2026-12-13T19:28:55.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "V7 Player Lite 1.0.0 – Free, Open-Source Media Player for PS4 [IPTV & STREMIO]",
-        "score": 31,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yk6b3n/v7_player_lite_100_free_opensource_media_player/",
-        "createdAt": "2026-12-13T21:54:09.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "A win is a win",
-        "score": 31,
+        "score": 38,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yk3a1h/a_win_is_a_win/",
         "createdAt": "2026-12-13T19:37:56.000Z"
       },
       {
         "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "V7 Player Lite 1.0.0 – Free, Open-Source Media Player for PS4 [IPTV & STREMIO]",
+        "score": 35,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yk6b3n/v7_player_lite_100_free_opensource_media_player/",
+        "createdAt": "2026-12-13T21:54:09.000Z"
+      },
+      {
+        "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "ps5-discord-ng 1.0 Released — Native 1440p60 & 4K60 Discord Go Live Streaming on PS5 (FW 11.00–13.60, No PSN / No Capture Card)",
-        "score": 27,
+        "score": 30,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1ykbqal/ps5discordng_10_released_native_1440p60_4k60/",
         "createdAt": "2026-12-14T02:23:19.000Z"
       },
@@ -143,7 +137,7 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "How can we donate? and to which developers specifically?",
-        "score": 26,
+        "score": 30,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ykdfh2/how_can_we_donate_and_to_which_developers/",
         "createdAt": "2026-12-14T03:55:22.000Z"
       },
@@ -151,7 +145,7 @@
         "platform": "Reddit",
         "community": "PS4Mods",
         "title": "PS4 port with a Radhan moveset mod",
-        "score": 25,
+        "score": 26,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yju8ci/ps4_port_with_for_radhan_moveset_mod/",
         "createdAt": "2026-12-13T12:49:59.000Z"
       },
@@ -159,23 +153,15 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "[Release v0.1.0] Xenoblade Chronicles 3: Switch 2 Edition - Native PS5 Static Recompilation (PPSA89208) - 1440p/4K, ~50 FPS Avg, 1 Hour Continuous Gameplay",
-        "score": 20,
+        "score": 21,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yjt8aj/release_v010_xenoblade_chronicles_3_switch_2/",
         "createdAt": "2026-12-13T11:50:51.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "Where to find PS5 patches / XML files for PS Patch",
-        "score": 20,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yjp08g/where_to_find_ps5_patches_xml_files_for_ps_patch/",
-        "createdAt": "2026-12-13T07:13:55.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "PKG Zone Simpsons hit and run PS4 port",
-        "score": 16,
+        "score": 18,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yk27d9/pkg_zone_simpsons_hit_and_run_ps4_port/",
         "createdAt": "2026-12-13T18:51:23.000Z"
       },
@@ -189,14 +175,6 @@
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "How do I obtain DLC for my disc based games on JB FW?",
-        "score": 13,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yjq3bi/how_do_i_obtain_dlc_for_my_disc_based_games_on_jb/",
-        "createdAt": "2026-12-13T08:23:47.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "Por qué no lanzan GTA VI en PC?",
         "score": 12,
@@ -206,16 +184,16 @@
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "Miami simulator 6 game crash on a mission",
+        "title": "RDR2 PS5 60FPS?",
         "score": 12,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yjuxpv/miami_simulator_6_game_crash_on_a_mission/",
-        "createdAt": "2026-12-13T13:26:48.000Z"
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yk3l1x/rdr2_ps5_60fps/",
+        "createdAt": "2026-12-13T19:51:23.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS4Mods",
         "title": "[RELEASE] Pokemon Stadium 1 PS4 Port",
-        "score": 11,
+        "score": 12,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yk8cth/release_pokemon_stadium_1_ps4_port/",
         "createdAt": "2026-12-13T23:32:34.000Z"
       },
@@ -223,25 +201,33 @@
         "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "Prospero Sender Ultra .57, New speed records, Avg 1740MBps, fastest package installer, stream install a 212GB pkg game in 4 minutes.",
-        "score": 10,
+        "score": 11,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yk3hs8/prospero_sender_ultra_57_new_speed_records_avg/",
         "createdAt": "2026-12-13T19:47:25.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "I can play my PS5 from my Tesla now",
-        "score": 10,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ykfoxa/i_can_play_my_ps5_from_my_tesla_now/",
-        "createdAt": "2026-12-14T06:03:54.000Z"
+        "title": "Miami simulator 6 game crash on a mission",
+        "score": 11,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yjuxpv/miami_simulator_6_game_crash_on_a_mission/",
+        "createdAt": "2026-12-13T13:26:48.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "RDR2 PS5 60FPS?",
+        "title": "ps5-discord-ng 1.0 Released — Native 1440p60 & 4K60 Discord Go Live Streaming on PS5 (FW 11.00–13.60, No PSN / No Capture Card)",
         "score": 10,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yk3l1x/rdr2_ps5_60fps/",
-        "createdAt": "2026-12-13T19:51:23.000Z"
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ykbqgg/ps5discordng_10_released_native_1440p60_4k60/",
+        "createdAt": "2026-12-14T02:23:34.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "PS5 Slim – PTM7950 vs. Original Liquid Metal – Real-World Experiences?",
+        "score": 10,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yjyuk6/ps5_slim_ptm7950_vs_original_liquid_metal/",
+        "createdAt": "2026-12-13T16:28:01.000Z"
       },
       {
         "platform": "Reddit",
@@ -254,50 +240,50 @@
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "PS5 Slim – PTM7950 vs. Original Liquid Metal – Real-World Experiences?",
-        "score": 10,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yjyuk6/ps5_slim_ptm7950_vs_original_liquid_metal/",
-        "createdAt": "2026-12-13T16:28:01.000Z"
+        "title": "I can play my PS5 from my Tesla now",
+        "score": 9,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ykfoxa/i_can_play_my_ps5_from_my_tesla_now/",
+        "createdAt": "2026-12-14T06:03:54.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "[Release] Fire Emblem: Fortune's Weave (Switch 2) — Native PS5 Static Recompilation (PPSA99206) v0.1.0 | 1440p→4K 55–60 FPS + Open-Source Builder",
+        "score": 9,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ykbao6/release_fire_emblem_fortunes_weave_switch_2/",
+        "createdAt": "2026-12-14T02:00:29.000Z"
       },
       {
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "Windows on ps4?",
-        "score": 7,
+        "score": 8,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yk5yvm/windows_on_ps4/",
         "createdAt": "2026-12-13T21:38:09.000Z"
       },
       {
         "platform": "Reddit",
         "community": "ps4homebrew",
-        "title": "is there a way to play this game on fat ps4?",
-        "score": 7,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yjrhjg/is_there_a_way_to_play_this_game_on_fat_ps4/",
-        "createdAt": "2026-12-13T09:57:45.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps4homebrew",
         "title": "How do I use a gold hen boot loader?",
-        "score": 5,
+        "score": 7,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1ykcagq/how_do_i_use_a_gold_hen_boot_loader/",
         "createdAt": "2026-12-14T02:53:31.000Z"
       },
       {
         "platform": "Reddit",
         "community": "ps4homebrew",
-        "title": "Elysium online ps4",
-        "score": 5,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yjoo5f/elysium_online_ps4/",
-        "createdAt": "2026-12-13T06:53:03.000Z"
+        "title": "is there a way to play this game on fat ps4?",
+        "score": 6,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yjrhjg/is_there_a_way_to_play_this_game_on_fat_ps4/",
+        "createdAt": "2026-12-13T09:57:45.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "How to install modern warfare 3 correctly? I've tried all possibility and still failed",
+        "community": "ps5homebrew",
+        "title": "The witcher 1 and 2 ports?",
         "score": 5,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yjpe6j/how_to_install_modern_warfare_3_correctly_ive/",
-        "createdAt": "2026-12-13T07:39:03.000Z"
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yk3f23/the_witcher_1_and_2_ports/",
+        "createdAt": "2026-12-13T19:44:10.000Z"
       },
       {
         "platform": "Reddit",
@@ -310,10 +296,18 @@
       {
         "platform": "Reddit",
         "community": "ps5homebrew",
-        "title": "The witcher 1 and 2 ports?",
+        "title": "What was the PS5 scene like before Relapse?",
         "score": 4,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yk3f23/the_witcher_1_and_2_ports/",
-        "createdAt": "2026-12-13T19:44:10.000Z"
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1ykg81x/what_was_the_ps5_scene_like_before_relapse/",
+        "createdAt": "2026-12-14T06:35:10.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "As of now what has changed of what u can do on a JB PS5?",
+        "score": 4,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1ykf1n0/as_of_now_what_has_changed_of_what_u_can_do_on_a/",
+        "createdAt": "2026-12-14T05:26:08.000Z"
       },
       {
         "platform": "Reddit",
@@ -322,14 +316,6 @@
         "score": 4,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yjxpry/can_i_use_different_controllers_for_emulation/",
         "createdAt": "2026-12-13T15:38:24.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "Error NP-31730-4 while sending Tlou remastered through remote package sender",
-        "score": 3,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yk5ggd/error_np317304_while_sending_tlou_remastered/",
-        "createdAt": "2026-12-13T21:14:42.000Z"
       },
       {
         "platform": "Reddit",
@@ -373,11 +359,19 @@
       },
       {
         "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "As of now what has changed of what u can do on a JB PS5?",
+        "community": "ps4homebrew",
+        "title": "Error NP-31730-4 while sending Tlou remastered through remote package sender",
         "score": 2,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1ykf1n0/as_of_now_what_has_changed_of_what_u_can_do_on_a/",
-        "createdAt": "2026-12-14T05:26:08.000Z"
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yk5ggd/error_np317304_while_sending_tlou_remastered/",
+        "createdAt": "2026-12-13T21:14:42.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "ps4debug",
+        "score": 2,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yjtrig/ps4debug/",
+        "createdAt": "2026-12-13T12:22:34.000Z"
       },
       {
         "platform": "Reddit",
@@ -421,11 +415,11 @@
       },
       {
         "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Elysium ps4 online",
-        "score": 2,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yjokew/elysium_ps4_online/",
-        "createdAt": "2026-12-13T06:46:25.000Z"
+        "community": "ps5homebrew",
+        "title": "Where can I find prospero eden saves?",
+        "score": 1,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1ykhc7u/where_can_i_find_prospero_eden_saves/",
+        "createdAt": "2026-12-14T07:47:21.000Z"
       },
       {
         "platform": "Reddit",
@@ -461,19 +455,11 @@
       },
       {
         "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "Low firmware PS5 fat disc and want to play GTA6",
+        "community": "PS4Mods",
+        "title": "Hypnotic Homebrew Music Streaming — How to remove songs from playlist?",
         "score": 1,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yk3zb1/low_firmware_ps5_fat_disc_and_want_to_play_gta6/",
-        "createdAt": "2026-12-13T20:08:10.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "Question: Can JB be used with POE2?",
-        "score": 1,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yk1x33/question_can_jb_be_used_with_poe2/",
-        "createdAt": "2026-12-13T18:39:06.000Z"
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1ykgvd7/hypnotic_homebrew_music_streaming_how_to_remove/",
+        "createdAt": "2026-12-14T07:16:12.000Z"
       },
       {
         "platform": "Reddit",
@@ -490,6 +476,14 @@
         "score": 1,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1ykaomn/question/",
         "createdAt": "2026-12-14T01:27:18.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "Is there a way to play Plants Vs. Zombies Garden Warfare 1 offline on Jailbroken PS4/PS5 today?",
+        "score": 1,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yk6bvq/is_there_a_way_to_play_plants_vs_zombies_garden/",
+        "createdAt": "2026-12-13T21:55:10.000Z"
       },
       {
         "platform": "Reddit",
@@ -520,7 +514,7 @@
       "platform": "Reddit",
       "community": "ps5homebrew",
       "title": "GTA 6 ONLINE IS HERE!",
-      "score": 172,
+      "score": 214,
       "url": "https://www.reddit.com/r/ps5homebrew/comments/1yk9ug1/gta_6_online_is_here/",
       "createdAt": "2026-12-14T00:43:12.000Z"
     },
@@ -528,16 +522,16 @@
       "ps4homebrew": {
         "platform": "Reddit",
         "community": "ps4homebrew",
-        "title": "BetterWifi v1.00",
-        "score": 160,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yjr5vp/betterwifi_v100/",
-        "createdAt": "2026-12-13T09:35:51.000Z"
+        "title": "Nintendo Switch on PlayStation 4?! A First Look 🎮",
+        "score": 174,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yk7svr/nintendo_switch_on_playstation_4_a_first_look/",
+        "createdAt": "2026-12-13T23:05:16.000Z"
       },
       "ps5homebrew": {
         "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "GTA 6 ONLINE IS HERE!",
-        "score": 172,
+        "score": 214,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yk9ug1/gta_6_online_is_here/",
         "createdAt": "2026-12-14T00:43:12.000Z"
       },
@@ -545,7 +539,7 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Prospero Sender Ultra .57, New speed records, Avg 1740MBps, fastest package installer, stream install a 212GB pkg game in 4 minutes.",
-        "score": 150,
+        "score": 151,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yk3hjm/prospero_sender_ultra_57_new_speed_records_avg/",
         "createdAt": "2026-12-13T19:47:09.000Z"
       },
@@ -555,7 +549,7 @@
         "platform": "Reddit",
         "community": "PS4Mods",
         "title": "PS4 port with a Radhan moveset mod",
-        "score": 25,
+        "score": 26,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yju8ci/ps4_port_with_for_radhan_moveset_mod/",
         "createdAt": "2026-12-13T12:49:59.000Z"
       }
@@ -599,7 +593,7 @@
         "platform": "Bluesky",
         "community": "following:MrMario2011",
         "title": "Not gonna lie, this was about my reaction seeing the PS3 XMB again after so long 🥹",
-        "score": 14,
+        "score": 15,
         "url": "https://bsky.app/profile/mrmario2011.com/post/3n4lqultbbk2h",
         "createdAt": "2026-12-14T01:10:30.853Z",
         "key": "at://did:plc:ctp7mtxklyh4h4k57ly2rgk3/app.bsky.feed.post/3n4lqultbbk2h:bafyreihuwauz2gus5p3fwyv7s3iwcogv4kw6rf3mss3ukvy7uz6xlztd6e"
@@ -636,7 +630,7 @@
       "platform": "Bluesky",
       "community": "following:MrMario2011",
       "title": "Not gonna lie, this was about my reaction seeing the PS3 XMB again after so long 🥹",
-      "score": 14,
+      "score": 15,
       "url": "https://bsky.app/profile/mrmario2011.com/post/3n4lqultbbk2h",
       "createdAt": "2026-12-14T01:10:30.853Z",
       "key": "at://did:plc:ctp7mtxklyh4h4k57ly2rgk3/app.bsky.feed.post/3n4lqultbbk2h:bafyreihuwauz2gus5p3fwyv7s3iwcogv4kw6rf3mss3ukvy7uz6xlztd6e"
