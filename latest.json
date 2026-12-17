@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T20:47:30.540Z",
-  "runTimePacific": "12/17/2026, 12:47 PST",
-  "windowStartPacific": "12/16/2026, 12:47 PST",
-  "windowEndPacific": "12/17/2026, 12:47 PST",
+  "generatedAt": "2026-12-17T23:04:14.829Z",
+  "runTimePacific": "12/17/2026, 15:04 PST",
+  "windowStartPacific": "12/16/2026, 15:04 PST",
+  "windowEndPacific": "12/17/2026, 15:04 PST",
   "status": "complete",
   "youtube": {
     "latest": {
@@ -39,7 +39,7 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "A PS5 mod to restore Jason's key (Lento House) [WIP]",
-        "score": 331,
+        "score": 336,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ymqh1h/a_ps5_mod_to_restore_jasons_key_lento_house_wip/",
         "createdAt": "2026-12-17T01:33:15.000Z"
       },
@@ -47,23 +47,15 @@
         "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "psxnet v1.0 beta is live — 50-player lobbies, 3D proximity voice chat, Last Stand & Revive, and Easy Install on jailbroken PS5",
-        "score": 232,
+        "score": 260,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yn2yr5/psxnet_v10_beta_is_live_50player_lobbies_3d/",
         "createdAt": "2026-12-17T13:42:46.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "Tried staying on firmware 14.23 on my PS5 Pro, and now I’m locked out of GTA 6",
-        "score": 120,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ymmf89/tried_staying_on_firmware_1423_on_my_ps5_pro_and/",
-        "createdAt": "2026-12-16T22:23:27.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS5_Jailbreak",
         "title": "Leonida Enhanced Edition 1.0.0",
-        "score": 103,
+        "score": 114,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yn22bp/leonida_enhanced_edition_100/",
         "createdAt": "2026-12-17T12:58:15.000Z"
       },
@@ -71,41 +63,33 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Put WebKit Autoloader in Folder. Almost had to reformat.",
-        "score": 86,
+        "score": 96,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ymxlew/put_webkit_autoloader_in_folder_almost_had_to/",
         "createdAt": "2026-12-17T08:17:41.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "Sponsor @SiSTR0 on GitHub Sponsors",
-        "score": 66,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yml8hx/sponsor_sistr0_on_github_sponsors/",
-        "createdAt": "2026-12-16T21:31:42.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "[Release] Garlic SaveHub — Download & Install PS5/PS4 Game Saves Straight On Your PS5 (No PC, No FTP, Zero Overwrite)",
-        "score": 65,
+        "score": 68,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ymvpq1/release_garlic_savehub_download_install_ps5ps4/",
         "createdAt": "2026-12-17T06:17:03.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "This just absolutely blows my mind.",
-        "score": 51,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1ymrtkl/this_just_absolutely_blows_my_mind/",
-        "createdAt": "2026-12-17T02:42:23.000Z"
+        "community": "PS5_Jailbreak",
+        "title": "Replaced PS5 Liquid Metal with PTM7950",
+        "score": 60,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ymwgtw/replaced_ps5_liquid_metal_with_ptm7950/",
+        "createdAt": "2026-12-17T07:03:45.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "Replaced PS5 Liquid Metal with PTM7950",
-        "score": 51,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ymwgtw/replaced_ps5_liquid_metal_with_ptm7950/",
-        "createdAt": "2026-12-17T07:03:45.000Z"
+        "community": "ps5homebrew",
+        "title": "This just absolutely blows my mind.",
+        "score": 56,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1ymrtkl/this_just_absolutely_blows_my_mind/",
+        "createdAt": "2026-12-17T02:42:23.000Z"
       },
       {
         "platform": "Reddit",
@@ -119,15 +103,39 @@
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "Minecraft java ps4",
-        "score": 33,
+        "score": 36,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yn1vth/minecraft_java_ps4/",
         "createdAt": "2026-12-17T12:48:40.000Z"
       },
       {
         "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "Phantom Blade Zero has been dumped with backport 4.xx",
+        "score": 36,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yndl8v/phantom_blade_zero_has_been_dumped_with_backport/",
+        "createdAt": "2026-12-17T21:03:33.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "FIRST AND BEST Switch Store !",
+        "score": 34,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yndh4n/first_and_best_switch_store/",
+        "createdAt": "2026-12-17T20:58:57.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "[Release] LeonidasMap — Live Interactive Map & In-Game Marker Payload for Leonida on Jailbroken PS5",
+        "score": 34,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yndk9k/release_leonidasmap_live_interactive_map_ingame/",
+        "createdAt": "2026-12-17T21:02:23.000Z"
+      },
+      {
+        "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "Guess who lost all Elden Ring and Dark Souls 2 progress thanks to the ✨WONDERFUL✨ ★Delete★ option",
-        "score": 32,
+        "score": 29,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1ymq3cm/guess_who_lost_all_elden_ring_and_dark_souls_2/",
         "createdAt": "2026-12-17T01:13:37.000Z"
       },
@@ -135,65 +143,97 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Orbitals via Cloudiny",
-        "score": 20,
+        "score": 28,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ymzm03/orbitals_via_cloudiny/",
         "createdAt": "2026-12-17T10:32:52.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "psxnet v1.0 beta is live — 50-player lobbies, 3D proximity voice chat, Last Stand & Revive, and Easy Install on jailbroken PS5",
-        "score": 15,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yn2z2n/psxnet_v10_beta_is_live_50player_lobbies_3d/",
-        "createdAt": "2026-12-17T13:43:14.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "First App i ever made",
-        "score": 14,
+        "score": 21,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1ynboe5/first_app_i_ever_made/",
         "createdAt": "2026-12-17T19:44:00.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
+        "title": "psxnet v1.0 beta is live — 50-player lobbies, 3D proximity voice chat, Last Stand & Revive, and Easy Install on jailbroken PS5",
+        "score": 21,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yn2z2n/psxnet_v10_beta_is_live_50player_lobbies_3d/",
+        "createdAt": "2026-12-17T13:43:14.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
         "title": "PS5 Pro 11.60 vs 13.60 – PSSR, Blu-ray pairing / PPSA38500 GTA VI",
-        "score": 13,
+        "score": 16,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ymx3zi/ps5_pro_1160_vs_1360_pssr_bluray_pairing/",
         "createdAt": "2026-12-17T07:45:06.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "I’m in—the JB is so smooth",
-        "score": 13,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yn0orp/im_in_the_jb_is_so_smooth/",
-        "createdAt": "2026-12-17T11:41:48.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "I built a direct-LAN GTA VI save editor for Jailbroken PS5 (no Data Transfer, no GarlicSaves, no manual FTP, no elfldr needed) — SaveGarage JB-PS5",
-        "score": 12,
+        "score": 13,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yn2rdp/i_built_a_directlan_gta_vi_save_editor_for/",
         "createdAt": "2026-12-17T13:32:27.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "This may be a silly question but is there any way to use my quest 2 for psvr games on a jailbroken ps5? I'm using firmware 13.60.",
+        "community": "ps5homebrew",
+        "title": "Trying to port vise skate to ps5",
         "score": 12,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ymlif5/this_may_be_a_silly_question_but_is_there_any_way/",
-        "createdAt": "2026-12-16T21:43:35.000Z"
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1ymuu98/trying_to_port_vise_skate_to_ps5/",
+        "createdAt": "2026-12-17T05:27:01.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "I’m in—the JB is so smooth",
+        "score": 12,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yn0orp/im_in_the_jb_is_so_smooth/",
+        "createdAt": "2026-12-17T11:41:48.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "Ps app updating recent games",
+        "score": 10,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yn7vu4/ps_app_updating_recent_games/",
+        "createdAt": "2026-12-17T17:10:50.000Z"
       },
       {
         "platform": "Reddit",
         "community": "ps5homebrew",
-        "title": "Trying to port vise skate to ps5",
-        "score": 11,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1ymuu98/trying_to_port_vise_skate_to_ps5/",
-        "createdAt": "2026-12-17T05:27:01.000Z"
+        "title": "Does anyone still have GTA VI's original launch version (01.002.001) on PS5?",
+        "score": 10,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1ynbvc2/does_anyone_still_have_gta_vis_original_launch/",
+        "createdAt": "2026-12-17T19:51:46.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "DNS redirect = Safe, right? What are people doing to get their consoles banned?",
+        "score": 10,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yn824s/dns_redirect_safe_right_what_are_people_doing_to/",
+        "createdAt": "2026-12-17T17:17:51.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "How to Use Velocity (Open Source + Free PS5 Save Manager) For both non-jailbroken + Jailbroken PS5s",
+        "score": 10,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yn56aj/how_to_use_velocity_open_source_free_ps5_save/",
+        "createdAt": "2026-12-17T15:20:24.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "Just cleaned and changed termal paste on friend old PS4. It's on 12.00 should I update or can use new web jailbreak",
+        "score": 9,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1ymzu8g/just_cleaned_and_changed_termal_paste_on_friend/",
+        "createdAt": "2026-12-17T10:47:37.000Z"
       },
       {
         "platform": "Reddit",
@@ -206,64 +246,32 @@
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "How to Use Velocity (Open Source + Free PS5 Save Manager) For both non-jailbroken + Jailbroken PS5s",
-        "score": 8,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yn56aj/how_to_use_velocity_open_source_free_ps5_save/",
-        "createdAt": "2026-12-17T15:20:24.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "Ps app updating recent games",
-        "score": 7,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yn7vu4/ps_app_updating_recent_games/",
-        "createdAt": "2026-12-17T17:10:50.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "Just cleaned and changed termal paste on friend old PS4. It's on 12.00 should I update or can use new web jailbreak",
-        "score": 7,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1ymzu8g/just_cleaned_and_changed_termal_paste_on_friend/",
-        "createdAt": "2026-12-17T10:47:37.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "Does anyone still have GTA VI's original launch version (01.002.001) on PS5?",
-        "score": 7,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1ynbvc2/does_anyone_still_have_gta_vis_original_launch/",
-        "createdAt": "2026-12-17T19:51:46.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "Any keyboard/mouse homebrew for FW 13.60?",
-        "score": 6,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1ymm0ww/any_keyboardmouse_homebrew_for_fw_1360/",
-        "createdAt": "2026-12-16T22:06:12.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS5_Jailbreak",
         "title": "Any reason to stay on 5.50? Y2JB sometimes fail and need to reboot. How about relapse JB?",
-        "score": 6,
+        "score": 8,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ymqrv7/any_reason_to_stay_on_550_y2jb_sometimes_fail_and/",
         "createdAt": "2026-12-17T01:48:54.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "Can i remove a jailbreak without getting banned?",
-        "score": 5,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yn3hxo/can_i_remove_a_jailbreak_without_getting_banned/",
-        "createdAt": "2026-12-17T14:07:28.000Z"
+        "community": "PS4Mods",
+        "title": "Call of Duty: MW3 Classic for PS4",
+        "score": 8,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1ymtjsv/call_of_duty_mw3_classic_for_ps4/",
+        "createdAt": "2026-12-17T04:15:12.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "Leonida Enhanced edition 1.0.0",
+        "score": 7,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1ynf35b/leonida_enhanced_edition_100/",
+        "createdAt": "2026-12-17T22:09:14.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Bazzite vs Native?",
-        "score": 5,
+        "score": 6,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yn7xbo/bazzite_vs_native/",
         "createdAt": "2026-12-17T17:12:25.000Z"
       },
@@ -271,17 +279,17 @@
         "platform": "Reddit",
         "community": "PS4Mods",
         "title": "Infinitykkj Store",
-        "score": 5,
+        "score": 6,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yn3xh4/infinitykkj_store/",
         "createdAt": "2026-12-17T14:26:38.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Call of Duty: MW3 Classic for PS4",
-        "score": 5,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1ymtjsv/call_of_duty_mw3_classic_for_ps4/",
-        "createdAt": "2026-12-17T04:15:12.000Z"
+        "community": "ps4homebrew",
+        "title": "zelda botw on ps4",
+        "score": 4,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yn7sgy/zelda_botw_on_ps4/",
+        "createdAt": "2026-12-17T17:07:10.000Z"
       },
       {
         "platform": "Reddit",
@@ -293,19 +301,19 @@
       },
       {
         "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Why 14.04 Jailbreak dont work on PS4 PRO?",
-        "score": 4,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1ymkzq7/why_1404_jailbreak_dont_work_on_ps4_pro/",
-        "createdAt": "2026-12-16T21:21:01.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "anyone know what to do abt this ?",
         "score": 3,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1ymp58z/anyone_know_what_to_do_abt_this/",
         "createdAt": "2026-12-17T00:27:25.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "PS4 Pro on 11.00 — What's the best and most stable jailbreak method right now?",
+        "score": 3,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1ynez77/ps4_pro_on_1100_whats_the_best_and_most_stable/",
+        "createdAt": "2026-12-17T22:04:34.000Z"
       },
       {
         "platform": "Reddit",
@@ -326,10 +334,10 @@
       {
         "platform": "Reddit",
         "community": "ps4homebrew",
-        "title": "NEED HELP GUYS",
+        "title": "Can i remove a jailbreak without getting banned?",
         "score": 3,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yn07r3/need_help_guys/",
-        "createdAt": "2026-12-17T11:11:29.000Z"
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yn3hxo/can_i_remove_a_jailbreak_without_getting_banned/",
+        "createdAt": "2026-12-17T14:07:28.000Z"
       },
       {
         "platform": "Reddit",
@@ -342,26 +350,18 @@
       {
         "platform": "Reddit",
         "community": "PS4Mods",
-        "title": "someone has the pkg?",
+        "title": "Posn valió V3rg4s.",
         "score": 3,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yn7bm4/someone_has_the_pkg/",
-        "createdAt": "2026-12-17T16:48:15.000Z"
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1ymsp59/posn_valió_v3rg4s/",
+        "createdAt": "2026-12-17T03:28:42.000Z"
       },
       {
         "platform": "Reddit",
         "community": "ps4homebrew",
-        "title": "zelda botw on ps4",
+        "title": "NEED HELP GUYS",
         "score": 2,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yn7sgy/zelda_botw_on_ps4/",
-        "createdAt": "2026-12-17T17:07:10.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "What would you do with FW v8.03?",
-        "score": 2,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yn6upl/what_would_you_do_with_fw_v803/",
-        "createdAt": "2026-12-17T16:29:04.000Z"
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yn07r3/need_help_guys/",
+        "createdAt": "2026-12-17T11:11:29.000Z"
       },
       {
         "platform": "Reddit",
@@ -370,6 +370,22 @@
         "score": 2,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yn231w/minecraft_java/",
         "createdAt": "2026-12-17T12:59:22.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "someone has the pkg?",
+        "score": 2,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yn7bm4/someone_has_the_pkg/",
+        "createdAt": "2026-12-17T16:48:15.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "PS4 PRO (14.04) JAILBREAK SOLUTION RELEASE!!!",
+        "score": 2,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1ynf3bi/ps4_pro_1404_jailbreak_solution_release/",
+        "createdAt": "2026-12-17T22:09:27.000Z"
       },
       {
         "platform": "Reddit",
@@ -398,26 +414,10 @@
       {
         "platform": "Reddit",
         "community": "PS4Mods",
-        "title": "Posn valió V3rg4s.",
-        "score": 2,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1ymsp59/posn_valió_v3rg4s/",
-        "createdAt": "2026-12-17T03:28:42.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS4Mods",
         "title": "Tutorial",
         "score": 2,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1ymnyjc/tutorial/",
         "createdAt": "2026-12-16T23:34:06.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "how do i launch gta after getting the menu? it says u gotta update my system software ?",
-        "score": 2,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1ymm69v/how_do_i_launch_gta_after_getting_the_menu_it/",
-        "createdAt": "2026-12-16T22:12:34.000Z"
       },
       {
         "platform": "Reddit",
@@ -438,6 +438,14 @@
       {
         "platform": "Reddit",
         "community": "ps5homebrew",
+        "title": "[Release] LeonidasMap — Live Interactive Map & In-Game Marker Payload for Leonida on Jailbroken PS5",
+        "score": 1,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yndkkt/release_leonidasmap_live_interactive_map_ingame/",
+        "createdAt": "2026-12-17T21:02:47.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
         "title": "One particular exFAT game wont show up in library, Not sure what to do.",
         "score": 1,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yna519/one_particular_exfat_game_wont_show_up_in_library/",
@@ -450,38 +458,6 @@
         "score": 1,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yn8pd2/possible_reason_for_karnel_panic/",
         "createdAt": "2026-12-17T17:43:54.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "Could egpus in the ps5 be possible?",
-        "score": 1,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yn6ptu/could_egpus_in_the_ps5_be_possible/",
-        "createdAt": "2026-12-17T16:23:28.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "PKG game won't start",
-        "score": 1,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yn40sv/pkg_game_wont_start/",
-        "createdAt": "2026-12-17T14:30:39.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "Something like ng-discord-ps5 for spotify?",
-        "score": 1,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yn2t0j/something_like_ngdiscordps5_for_spotify/",
-        "createdAt": "2026-12-17T13:34:47.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "CE-108255-1 Error Running Miami Simulator",
-        "score": 1,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yn12yu/ce1082551_error_running_miami_simulator/",
-        "createdAt": "2026-12-17T12:04:23.000Z"
       },
       {
         "platform": "Reddit",
@@ -514,13 +490,37 @@
         "score": 1,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yn4wgw/if_i_own_the_game_and_i_use_the_jb_to_upscale_it/",
         "createdAt": "2026-12-17T15:08:44.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "Can i remove a jailbreak without getting banned?",
+        "score": 1,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yn3i86/can_i_remove_a_jailbreak_without_getting_banned/",
+        "createdAt": "2026-12-17T14:07:51.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "How do I get GTA V version 1.48",
+        "score": 0,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1ynb1ti/how_do_i_get_gta_v_version_148/",
+        "createdAt": "2026-12-17T19:17:24.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "Green hat boy oot",
+        "score": 0,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1ynchop/green_hat_boy_oot/",
+        "createdAt": "2026-12-17T20:17:17.000Z"
       }
     ],
     "topOverall": {
       "platform": "Reddit",
       "community": "PS5_Jailbreak",
       "title": "A PS5 mod to restore Jason's key (Lento House) [WIP]",
-      "score": 331,
+      "score": 336,
       "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ymqh1h/a_ps5_mod_to_restore_jasons_key_lento_house_wip/",
       "createdAt": "2026-12-17T01:33:15.000Z"
     },
@@ -528,16 +528,16 @@
       "ps4homebrew": {
         "platform": "Reddit",
         "community": "ps4homebrew",
-        "title": "Sponsor @SiSTR0 on GitHub Sponsors",
-        "score": 66,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yml8hx/sponsor_sistr0_on_github_sponsors/",
-        "createdAt": "2026-12-16T21:31:42.000Z"
+        "title": "Minecraft java ps4",
+        "score": 36,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yn1vth/minecraft_java_ps4/",
+        "createdAt": "2026-12-17T12:48:40.000Z"
       },
       "ps5homebrew": {
         "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "psxnet v1.0 beta is live — 50-player lobbies, 3D proximity voice chat, Last Stand & Revive, and Easy Install on jailbroken PS5",
-        "score": 232,
+        "score": 260,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yn2yr5/psxnet_v10_beta_is_live_50player_lobbies_3d/",
         "createdAt": "2026-12-17T13:42:46.000Z"
       },
@@ -545,7 +545,7 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "A PS5 mod to restore Jason's key (Lento House) [WIP]",
-        "score": 331,
+        "score": 336,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ymqh1h/a_ps5_mod_to_restore_jasons_key_lento_house_wip/",
         "createdAt": "2026-12-17T01:33:15.000Z"
       },
@@ -555,7 +555,7 @@
         "platform": "Reddit",
         "community": "PS4Mods",
         "title": "I’m in—the JB is so smooth",
-        "score": 13,
+        "score": 12,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yn0orp/im_in_the_jb_is_so_smooth/",
         "createdAt": "2026-12-17T11:41:48.000Z"
       }
@@ -606,6 +606,15 @@
       },
       {
         "platform": "Bluesky",
+        "community": "following:dravszoo.bsky.social",
+        "title": "➭ PS5 Phantom Blade Zero by Speed-007 🔥🧐",
+        "score": 5,
+        "url": "https://bsky.app/profile/dravszoo.bsky.social/post/3n4u5gn53kc2v",
+        "createdAt": "2026-12-17T09:16:39.145Z",
+        "key": "at://did:plc:6zbijuxht2yrnxztqwnprcm7/app.bsky.feed.post/3n4u5gn53kc2v:bafyreihpiueiuupccsp3udelva3dvgatrdgm3vgyxqrsvanq4eaco6kidm"
+      },
+      {
+        "platform": "Bluesky",
         "community": "following:Consolefacts",
         "title": "PS5 News:\n\nJordy found a new webkit userland that works up to 14.42.\n\nWhen the new jailbreak releases, you’ll be able to use a website to activate it.\n\ntwitter-thread.com/t/2132795004...",
         "score": 4,
@@ -615,30 +624,21 @@
       },
       {
         "platform": "Bluesky",
-        "community": "following:dravszoo.bsky.social",
-        "title": "➭ PS5 Phantom Blade Zero by Speed-007 🔥🧐",
-        "score": 4,
-        "url": "https://bsky.app/profile/dravszoo.bsky.social/post/3n4u5gn53kc2v",
-        "createdAt": "2026-12-17T09:16:39.145Z",
-        "key": "at://did:plc:6zbijuxht2yrnxztqwnprcm7/app.bsky.feed.post/3n4u5gn53kc2v:bafyreihpiueiuupccsp3udelva3dvgatrdgm3vgyxqrsvanq4eaco6kidm"
-      },
-      {
-        "platform": "Bluesky",
-        "community": "following:dravszoo.bsky.social",
-        "title": "➭ NEW PS4 Backport Games 🧐",
+        "community": "following:Consolefacts",
+        "title": "PS5 News:\n\nA user named Bobby Johnson revealed he has been working on a PSN replacement server for PS5.\n\nIt lets us use ALL features again of the system like Profile and Party Chat.\n\ntwitter-thread.com/t/2133405914...\n\ntwitter-thread.com/t/2133422585...",
         "score": 2,
-        "url": "https://bsky.app/profile/dravszoo.bsky.social/post/3n4swpz2zhs2v",
-        "createdAt": "2026-12-16T21:43:59.444Z",
-        "key": "at://did:plc:6zbijuxht2yrnxztqwnprcm7/app.bsky.feed.post/3n4swpz2zhs2v:bafyreifwiyj4ibn6pv72dwzsvb6fdzlfxzzvjadt45bbgoxzlgdb2c66re"
+        "url": "https://bsky.app/profile/consolefacts.bsky.social/post/3n4uduxlye227",
+        "createdAt": "2026-12-17T11:12:01.540Z",
+        "key": "at://did:plc:u5543hkwxyhmhegvrqqovz74/app.bsky.feed.post/3n4uduxlye227:bafyreiapnwwv4nnhl7erus5nnwkis7n5zc3cbdvrws2xvxgcvfcrh3hliy"
       },
       {
         "platform": "Bluesky",
         "community": "following:Consolefacts",
-        "title": "PS5 News:\n\nA user named Bobby Johnson revealed he has been working on a PSN replacement server for PS5.\n\nIt lets us use ALL features again of the system like Profile and Party Chat.\n\ntwitter-thread.com/t/2133405914...\n\ntwitter-thread.com/t/2133422585...",
-        "score": 1,
-        "url": "https://bsky.app/profile/consolefacts.bsky.social/post/3n4uduxlye227",
-        "createdAt": "2026-12-17T11:12:01.540Z",
-        "key": "at://did:plc:u5543hkwxyhmhegvrqqovz74/app.bsky.feed.post/3n4uduxlye227:bafyreiapnwwv4nnhl7erus5nnwkis7n5zc3cbdvrws2xvxgcvfcrh3hliy"
+        "title": "PS4 News:\n\nPro users were reporting issues with the new 14.04 jailbreak.\nA fix has now been made and deployed.\n\nUse this updated host: nexo1404.netlify.app",
+        "score": 0,
+        "url": "https://bsky.app/profile/consolefacts.bsky.social/post/3n4vkninsic2e",
+        "createdAt": "2026-12-17T22:45:44.544Z",
+        "key": "at://did:plc:u5543hkwxyhmhegvrqqovz74/app.bsky.feed.post/3n4vkninsic2e:bafyreiaaq4w6ppl27x5ouvftk66r3oaondq7eysgtdytcp4ut3u4qkqwkm"
       },
       {
         "platform": "Bluesky",
