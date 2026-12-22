@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-21T23:15:25.554Z",
-  "runTimePacific": "12/21/2026, 15:15 PST",
-  "windowStartPacific": "12/20/2026, 15:15 PST",
-  "windowEndPacific": "12/21/2026, 15:15 PST",
+  "generatedAt": "2026-12-22T01:52:09.432Z",
+  "runTimePacific": "12/21/2026, 17:52 PST",
+  "windowStartPacific": "12/20/2026, 17:52 PST",
+  "windowEndPacific": "12/21/2026, 17:52 PST",
   "status": "complete",
   "youtube": {
     "latest": {
@@ -104,31 +104,39 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Ocarina of Time Running Natively on PS5 via Longshot Oberon v4.0.1 Showcase",
-        "score": 284,
+        "score": 297,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yq0r1p/ocarina_of_time_running_natively_on_ps5_via/",
         "createdAt": "2026-12-21T07:17:55.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
+        "title": "Finally got kstuff working on 14.00",
+        "score": 131,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yqlcmy/finally_got_kstuff_working_on_1400/",
+        "createdAt": "2026-12-21T23:37:11.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
         "title": "Ocarina of Time on PS5 via Mariachii Alpha 1.1 Release Showcase",
-        "score": 120,
+        "score": 127,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ypy342/ocarina_of_time_on_ps5_via_mariachii_alpha_11/",
         "createdAt": "2026-12-21T04:42:00.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "Secret Stash",
-        "score": 104,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1ypszd0/secret_stash/",
-        "createdAt": "2026-12-21T00:11:14.000Z"
+        "community": "PS5_Jailbreak",
+        "title": "WIP (but working) kstuff for 14.00 - 14.10",
+        "score": 113,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yqj0r7/wip_but_working_kstuff_for_1400_1410/",
+        "createdAt": "2026-12-21T21:52:35.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "PS5 Limitless App Preview",
-        "score": 104,
+        "score": 111,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yq08d5/ps5_limitless_app_preview/",
         "createdAt": "2026-12-21T06:46:33.000Z"
       },
@@ -136,71 +144,79 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "[Release] PS5 Remote v1.0.0 – Power on your PS5 from fully OFF, automate macros and control it via Home Assistant using a single ESP32",
-        "score": 80,
+        "score": 79,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ypxv06/release_ps5_remote_v100_power_on_your_ps5_from/",
         "createdAt": "2026-12-21T04:29:10.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "WIP (but working) kstuff for 14.00 - 14.10",
-        "score": 76,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yqj0r7/wip_but_working_kstuff_for_1400_1410/",
-        "createdAt": "2026-12-21T21:52:35.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "Leonida Enhanced Edition 2.0.0 for GTA VI 01.003.001",
-        "score": 63,
+        "score": 68,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yq9ikt/leonida_enhanced_edition_200_for_gta_vi_01003001/",
         "createdAt": "2026-12-21T15:24:30.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "ETA on first public release of kstuff 14.00",
-        "score": 53,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yptt15/eta_on_first_public_release_of_kstuff_1400/",
-        "createdAt": "2026-12-21T00:53:17.000Z"
+        "title": "// feedback and bug reports are very welcome! - peregrine 1.1 released (gta 6): dynamic weather, airplay radio, high shadows, time controls & rain fix 2",
+        "score": 51,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yqceps/feedback_and_bug_reports_are_very_welcome/",
+        "createdAt": "2026-12-21T17:21:31.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "[Release] iPlay 0.1 Test: online Play Now for NBA 2K27 on jailbroken PS5",
-        "score": 51,
+        "score": 50,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yq1hfb/release_iplay_01_test_online_play_now_for_nba/",
         "createdAt": "2026-12-21T08:04:35.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "Many are running the new open-source jailbreak of the 14.xx versions like crazy, when it's best to wait until it becomes more stable and Jordy releases his version.",
-        "score": 49,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ypt73z/many_are_running_the_new_opensource_jailbreak_of/",
-        "createdAt": "2026-12-21T00:22:09.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS5_Jailbreak",
         "title": "Leonida Enhanced Edition 2.0.0 for GTA VI 01.003.001",
-        "score": 42,
+        "score": 46,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yq96hv/leonida_enhanced_edition_200_for_gta_vi_01003001/",
         "createdAt": "2026-12-21T15:10:38.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "// feedback and bug reports are very welcome! - peregrine 1.1 released (gta 6): dynamic weather, airplay radio, high shadows, time controls & rain fix 2",
-        "score": 42,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yqceps/feedback_and_bug_reports_are_very_welcome/",
-        "createdAt": "2026-12-21T17:21:31.000Z"
+        "title": "Leonidas Menu 0.7 Decompiled",
+        "score": 40,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yql616/leonidas_menu_07_decompiled/",
+        "createdAt": "2026-12-21T23:28:29.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "Made a lightweight, ad-free searchable PS4 index so you don't have to deal with clunky sites anymore (5,700+ entries)",
+        "score": 37,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yqh4lt/made_a_lightweight_adfree_searchable_ps4_index_so/",
+        "createdAt": "2026-12-21T20:31:08.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "GTA 6 Crossplay – 2 PS5s × VODKA 0.8.1 (PC) | Cruising Through Leonida with ViceLAN v0.5.0 mod",
+        "score": 29,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yqf3o3/gta_6_crossplay_2_ps5s_vodka_081_pc_cruising/",
+        "createdAt": "2026-12-21T19:09:33.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "The legend of zelda breath of the last wii u version is playble now on the last Crema emulator on ps4 with graphic packs",
+        "score": 28,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yqiw0g/the_legend_of_zelda_breath_of_the_last_wii_u/",
+        "createdAt": "2026-12-21T21:46:54.000Z"
       },
       {
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "Got a Playstation 4 For 80 Euro",
-        "score": 27,
+        "score": 26,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yq0lnv/got_a_playstation_4_for_80_euro/",
         "createdAt": "2026-12-21T07:08:50.000Z"
       },
@@ -208,47 +224,23 @@
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "PS4 Round Two?",
-        "score": 27,
+        "score": 26,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yq35rj/ps4_round_two/",
         "createdAt": "2026-12-21T09:54:21.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Made a lightweight, ad-free searchable PS4 index so you don't have to deal with clunky sites anymore (5,700+ entries)",
-        "score": 25,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yqh4lt/made_a_lightweight_adfree_searchable_ps4_index_so/",
-        "createdAt": "2026-12-21T20:31:08.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Guys does anyone one have completed save file of GTA VI global version (ppsa01650) or atleast till chapter 3?",
-        "score": 22,
+        "score": 21,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yq7inr/guys_does_anyone_one_have_completed_save_file_of/",
         "createdAt": "2026-12-21T14:00:04.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "PS4 Jailbreak 11.02 - Troubleshoot - Any app similar to PKGj on ps vita?",
-        "score": 22,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1ypu7ys/ps4_jailbreak_1102_troubleshoot_any_app_similar/",
-        "createdAt": "2026-12-21T01:14:18.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "GTA 6 Crossplay – 2 PS5s × VODKA 0.8.1 (PC) | Cruising Through Leonida with ViceLAN v0.5.0 mod",
-        "score": 18,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yqf3o3/gta_6_crossplay_2_ps5s_vodka_081_pc_cruising/",
-        "createdAt": "2026-12-21T19:09:33.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Spotify app working on ps5 without any sign in by just using mobile app connect feature.",
-        "score": 13,
+        "score": 15,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yqeavk/spotify_app_working_on_ps5_without_any_sign_in_by/",
         "createdAt": "2026-12-21T18:37:11.000Z"
       },
@@ -263,42 +255,42 @@
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "Am i cooked...",
-        "score": 12,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1ypuhvv/am_i_cooked/",
-        "createdAt": "2026-12-21T01:29:00.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "The legend of zelda breath of the last wii u version is playble now on the last Crema emulator on ps4 with graphic packs",
-        "score": 12,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yqiw0g/the_legend_of_zelda_breath_of_the_last_wii_u/",
-        "createdAt": "2026-12-21T21:46:54.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "Using legitimate games while jailbroken",
-        "score": 10,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yq2oyl/using_legitimate_games_while_jailbroken/",
-        "createdAt": "2026-12-21T09:24:19.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS5_Jailbreak",
         "title": "Cheat json file for Grand Theft Auto VI (PPSA01547 - v01.003.001)",
-        "score": 9,
+        "score": 11,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yq9cyo/cheat_json_file_for_grand_theft_auto_vi_ppsa01547/",
         "createdAt": "2026-12-21T15:18:06.000Z"
       },
       {
         "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "Using legitimate games while jailbroken",
+        "score": 11,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yq2oyl/using_legitimate_games_while_jailbroken/",
+        "createdAt": "2026-12-21T09:24:19.000Z"
+      },
+      {
+        "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "How to transfer VI save data from PPSA38500 to PPSA01547 -  v01.003.001",
-        "score": 6,
+        "score": 9,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yqh4zn/how_to_transfer_vi_save_data_from_ppsa38500_to/",
         "createdAt": "2026-12-21T20:31:37.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "FINAL FANTASY X BLITZBALL 1v1 MULTIPLAYER | ETERNAL HAZE v4.84",
+        "score": 9,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yq17o8/final_fantasy_x_blitzball_1v1_multiplayer_eternal/",
+        "createdAt": "2026-12-21T07:47:34.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "📚 Librarian — Turn Your PS4 into an E-Book Library! 🎮",
+        "score": 6,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yqmedn/librarian_turn_your_ps4_into_an_ebook_library/",
+        "createdAt": "2026-12-22T00:23:17.000Z"
       },
       {
         "platform": "Reddit",
@@ -310,19 +302,19 @@
       },
       {
         "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "I Made a Mod Menu for P.T. on PS4!",
-        "score": 6,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1ypsb16/i_made_a_mod_menu_for_pt_on_ps4/",
-        "createdAt": "2026-12-20T23:40:58.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "PS5Save or PS5Upload for game save and trophy backups",
         "score": 5,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1ypzmaw/ps5save_or_ps5upload_for_game_save_and_trophy/",
         "createdAt": "2026-12-21T06:09:06.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "Is there a way to use Claude Code / OpenCode with a jailbroken PS4 to automate memory analysis and cheat creation?",
+        "score": 4,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yqjwcs/is_there_a_way_to_use_claude_code_opencode_with_a/",
+        "createdAt": "2026-12-21T22:30:53.000Z"
       },
       {
         "platform": "Reddit",
@@ -339,22 +331,6 @@
         "score": 4,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yq3qjr/any_advice_for_cfb_27/",
         "createdAt": "2026-12-21T10:31:11.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Got a couple questions about 14.02 jailbreak",
-        "score": 4,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yps4gm/got_a_couple_questions_about_1402_jailbreak/",
-        "createdAt": "2026-12-20T23:31:46.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Outras lojas gratuitas para PS4 desbloqueado?",
-        "score": 4,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yps35f/outras_lojas_gratuitas_para_ps4_desbloqueado/",
-        "createdAt": "2026-12-20T23:30:02.000Z"
       },
       {
         "platform": "Reddit",
@@ -375,26 +351,34 @@
       {
         "platform": "Reddit",
         "community": "ps4homebrew",
+        "title": "Can I get my ps4 downgraded?",
+        "score": 2,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yqle7f/can_i_get_my_ps4_downgraded/",
+        "createdAt": "2026-12-21T23:39:15.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "BD-J exploit!",
+        "score": 2,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yqkw6s/bdj_exploit/",
+        "createdAt": "2026-12-21T23:15:45.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "When online",
+        "score": 2,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yqgwfm/when_online/",
+        "createdAt": "2026-12-21T20:21:41.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
         "title": "Dayz Jailbreak Question",
         "score": 2,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yq9cj3/dayz_jailbreak_question/",
         "createdAt": "2026-12-21T15:17:36.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "solución a \"no puedo conectar Spotify a mi PS4 liberada\"",
-        "score": 2,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yptpif/solución_a_no_puedo_conectar_spotify_a_mi_ps4/",
-        "createdAt": "2026-12-21T00:48:06.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "Need help with Spotify and blocking game updates.",
-        "score": 2,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1ypswqu/need_help_with_spotify_and_blocking_game_updates/",
-        "createdAt": "2026-12-21T00:07:48.000Z"
       },
       {
         "platform": "Reddit",
@@ -415,6 +399,22 @@
       {
         "platform": "Reddit",
         "community": "ps4homebrew",
+        "title": "P5R tradução Pt-br",
+        "score": 1,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yqn8ms/p5r_tradução_ptbr/",
+        "createdAt": "2026-12-22T01:05:07.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "What games play best on PS4 Pro?",
+        "score": 1,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yqmct7/what_games_play_best_on_ps4_pro/",
+        "createdAt": "2026-12-22T00:21:08.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
         "title": "Infinity kkj files wont uninstall",
         "score": 1,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yqi6sa/infinity_kkj_files_wont_uninstall/",
@@ -427,14 +427,6 @@
         "score": 1,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yqhazf/requesting_help_with_gta_4_on_ps4_pro/",
         "createdAt": "2026-12-21T20:38:42.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "When online",
-        "score": 1,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yqgwfm/when_online/",
-        "createdAt": "2026-12-21T20:21:41.000Z"
       },
       {
         "platform": "Reddit",
@@ -495,10 +487,10 @@
       {
         "platform": "Reddit",
         "community": "PS4Mods",
-        "title": "Conviene fare la modifica?",
+        "title": "Where to get Chaos;Child Love Chu Chu?",
         "score": 1,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yqk8xe/conviene_fare_la_modifica/",
-        "createdAt": "2026-12-21T22:46:45.000Z"
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yqlsnh/where_to_get_chaoschild_love_chu_chu/",
+        "createdAt": "2026-12-21T23:58:05.000Z"
       },
       {
         "platform": "Reddit",
@@ -507,6 +499,14 @@
         "score": 1,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yqj3cb/def_jam_ffyn_online_coming_to_ps4_doing_some_fps/",
         "createdAt": "2026-12-21T21:55:53.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "Infinity kkj store files wont uninstall from console",
+        "score": 1,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yqi5ja/infinity_kkj_store_files_wont_uninstall_from/",
+        "createdAt": "2026-12-21T21:14:55.000Z"
       },
       {
         "platform": "Reddit",
@@ -558,34 +558,34 @@
       },
       {
         "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "NEWB NEEDS HELP!",
+        "community": "PS4Mods",
+        "title": "Conviene fare la modifica?",
         "score": 0,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yq5txt/newb_needs_help/",
-        "createdAt": "2026-12-21T12:34:56.000Z"
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yqk8xe/conviene_fare_la_modifica/",
+        "createdAt": "2026-12-21T22:46:45.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "(help plz )ps automatically deleted my saves and users",
+        "community": "PS4Mods",
+        "title": "[Release] PS4-LAPSE v1.3 – GoldHEN 2.4b19.2 support",
         "score": 0,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yq25wi/help_plz_ps_automatically_deleted_my_saves_and/",
-        "createdAt": "2026-12-21T08:49:54.000Z"
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yqf385/release_ps4lapse_v13_goldhen_24b192_support/",
+        "createdAt": "2026-12-21T19:09:03.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "CE-36329-3 Error with PS4 Pro",
+        "community": "PS4Mods",
+        "title": "Please help me My scarlet Nexus DLC wont shown up in the game V1.05",
         "score": 0,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yq1psy/ce363293_error_with_ps4_pro/",
-        "createdAt": "2026-12-21T08:19:43.000Z"
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yq8l6e/please_help_me_my_scarlet_nexus_dlc_wont_shown_up/",
+        "createdAt": "2026-12-21T14:45:43.000Z"
       }
     ],
     "topOverall": {
       "platform": "Reddit",
       "community": "PS5_Jailbreak",
       "title": "Ocarina of Time Running Natively on PS5 via Longshot Oberon v4.0.1 Showcase",
-      "score": 284,
+      "score": 297,
       "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yq0r1p/ocarina_of_time_running_natively_on_ps5_via/",
       "createdAt": "2026-12-21T07:17:55.000Z"
     },
@@ -593,16 +593,16 @@
       "ps4homebrew": {
         "platform": "Reddit",
         "community": "ps4homebrew",
-        "title": "Secret Stash",
-        "score": 104,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1ypszd0/secret_stash/",
-        "createdAt": "2026-12-21T00:11:14.000Z"
+        "title": "Got a Playstation 4 For 80 Euro",
+        "score": 26,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yq0lnv/got_a_playstation_4_for_80_euro/",
+        "createdAt": "2026-12-21T07:08:50.000Z"
       },
       "ps5homebrew": {
         "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "Leonida Enhanced Edition 2.0.0 for GTA VI 01.003.001",
-        "score": 63,
+        "score": 68,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yq9ikt/leonida_enhanced_edition_200_for_gta_vi_01003001/",
         "createdAt": "2026-12-21T15:24:30.000Z"
       },
@@ -610,7 +610,7 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Ocarina of Time Running Natively on PS5 via Longshot Oberon v4.0.1 Showcase",
-        "score": 284,
+        "score": 297,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yq0r1p/ocarina_of_time_running_natively_on_ps5_via/",
         "createdAt": "2026-12-21T07:17:55.000Z"
       },
@@ -620,7 +620,7 @@
         "platform": "Reddit",
         "community": "PS4Mods",
         "title": "Made a lightweight, ad-free searchable PS4 index so you don't have to deal with clunky sites anymore (5,700+ entries)",
-        "score": 25,
+        "score": 37,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yqh4lt/made_a_lightweight_adfree_searchable_ps4_index_so/",
         "createdAt": "2026-12-21T20:31:08.000Z"
       }
@@ -664,7 +664,7 @@
         "platform": "Bluesky",
         "community": "following:MrMario2011",
         "title": "Expand Controller Options on Xbox 360 with Peer Pressure & UsbdSecPatch - Setup & Overview!\n\nWatch Here: youtu.be/Qy8MR0zBu30",
-        "score": 15,
+        "score": 17,
         "url": "https://bsky.app/profile/mrmario2011.com/post/3n574r5aj5s2c",
         "createdAt": "2026-12-21T18:03:52.547Z",
         "key": "at://did:plc:ctp7mtxklyh4h4k57ly2rgk3/app.bsky.feed.post/3n574r5aj5s2c:bafyreib2jcoi3ukbwlxwn4t3woebrt7zfqdvdwpsi5ictn6l4mprp3osaa"
@@ -677,6 +677,15 @@
         "url": "https://bsky.app/profile/dravszoo.bsky.social/post/3n573vnoyvs2a",
         "createdAt": "2026-12-21T17:48:32.353Z",
         "key": "at://did:plc:6zbijuxht2yrnxztqwnprcm7/app.bsky.feed.post/3n573vnoyvs2a:bafyreib3dan4gvebwtej2oekiarlwnbwe6dxfn3dnhejl4kecdlmbrkml4"
+      },
+      {
+        "platform": "Bluesky",
+        "community": "following:MrMario2011",
+        "title": "A friend of mine was on the fence about GTA VI after watching over 30 hours of it streamed. I let him try it on my setup and it finally clicked for him within 5 minutes. He now owns his first GTA game!\n\nJust play the game and form your opinion from there.",
+        "score": 5,
+        "url": "https://bsky.app/profile/mrmario2011.com/post/3n57pi7dyks2h",
+        "createdAt": "2026-12-21T23:38:54.243Z",
+        "key": "at://did:plc:ctp7mtxklyh4h4k57ly2rgk3/app.bsky.feed.post/3n57pi7dyks2h:bafyreiacxfznltgk4knetjy4k4jqlkgec6u5fugsutmmfkth4ybnlhn5wu"
       },
       {
         "platform": "Bluesky",
@@ -728,7 +737,7 @@
       "platform": "Bluesky",
       "community": "following:MrMario2011",
       "title": "Expand Controller Options on Xbox 360 with Peer Pressure & UsbdSecPatch - Setup & Overview!\n\nWatch Here: youtu.be/Qy8MR0zBu30",
-      "score": 15,
+      "score": 17,
       "url": "https://bsky.app/profile/mrmario2011.com/post/3n574r5aj5s2c",
       "createdAt": "2026-12-21T18:03:52.547Z",
       "key": "at://did:plc:ctp7mtxklyh4h4k57ly2rgk3/app.bsky.feed.post/3n574r5aj5s2c:bafyreib2jcoi3ukbwlxwn4t3woebrt7zfqdvdwpsi5ictn6l4mprp3osaa"
