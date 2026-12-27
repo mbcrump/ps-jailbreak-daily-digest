@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-27T21:01:03.357Z",
-  "runTimePacific": "12/27/2026, 13:01 PST",
-  "windowStartPacific": "12/26/2026, 13:01 PST",
-  "windowEndPacific": "12/27/2026, 13:01 PST",
+  "generatedAt": "2026-12-27T23:15:43.755Z",
+  "runTimePacific": "12/27/2026, 15:15 PST",
+  "windowStartPacific": "12/26/2026, 15:15 PST",
+  "windowEndPacific": "12/27/2026, 15:15 PST",
   "status": "complete",
   "youtube": {
     "latest": {
@@ -37,25 +37,9 @@
     "posts": [
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "Leonida Enhanced Edition 3.1.0: Prone, 13 weathers by name, no more yellow tint!",
-        "score": 1217,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yuagyd/leonida_enhanced_edition_310_prone_13_weathers_by/",
-        "createdAt": "2026-12-26T21:03:07.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "Kstuff NG v1.0.6 is out with support for 14.xx!",
-        "score": 476,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yucgqe/kstuff_ng_v106_is_out_with_support_for_14xx/",
-        "createdAt": "2026-12-26T22:36:52.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "GTA 4 on PS4 Pro!",
-        "score": 197,
+        "score": 238,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yut9bw/gta_4_on_ps4_pro/",
         "createdAt": "2026-12-27T14:08:57.000Z"
       },
@@ -63,39 +47,47 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "custom PSN Server on 11.60",
-        "score": 193,
+        "score": 207,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yurtmf/custom_psn_server_on_1160/",
         "createdAt": "2026-12-27T12:56:39.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "New official kstuff update addresses expired licenses on 14.23",
-        "score": 169,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yudjs0/new_official_kstuff_update_addresses_expired/",
-        "createdAt": "2026-12-26T23:29:27.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "Freedom of jailbreak makes you actually use your own hardware, as you please",
-        "score": 167,
+        "score": 179,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yuh2k5/freedom_of_jailbreak_make_u_actually_use_your_own/",
         "createdAt": "2026-12-27T02:25:07.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
+        "title": "New official kstuff update addresses expired licenses on 14.23",
+        "score": 173,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yudjs0/new_official_kstuff_update_addresses_expired/",
+        "createdAt": "2026-12-26T23:29:27.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
         "title": "Working app dumper on 14.00-14.40",
-        "score": 132,
+        "score": 152,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yutgmb/working_app_dumper_on_14001440/",
         "createdAt": "2026-12-27T14:18:32.000Z"
       },
       {
         "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "Miami Simulator's PC Mods Coming to PS5",
+        "score": 138,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yv36yu/miami_simulators_pc_mods_coming_to_ps5/",
+        "createdAt": "2026-12-27T21:16:14.000Z"
+      },
+      {
+        "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "[UPDATE] PS5 launcher for PS4",
-        "score": 98,
+        "score": 97,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yummtr/update_ps5_launcher_for_ps4/",
         "createdAt": "2026-12-27T07:37:20.000Z"
       },
@@ -103,15 +95,23 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Found a great, simple BOTW recomp that runs at steady 60 FPS native!",
-        "score": 86,
+        "score": 87,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yum8lz/found_a_great_simple_botw_recomp_that_runs_at/",
         "createdAt": "2026-12-27T07:13:13.000Z"
       },
       {
         "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "[Release] Debrid Manager v2.2.7 – Direct disk image installs, a new Browse section and fixes for large streamed installs",
+        "score": 85,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yuihq6/release_debrid_manager_v227_direct_disk_image/",
+        "createdAt": "2026-12-27T03:40:44.000Z"
+      },
+      {
+        "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Rockstar Table Tennis has been fully decompiled with online multiplayer restored",
-        "score": 84,
+        "score": 85,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yuhr9d/rockstar_table_tennis_has_been_fully_decompiled/",
         "createdAt": "2026-12-27T03:01:06.000Z"
       },
@@ -119,71 +119,71 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Kstuff -ng 1.06 shuout down your console on 14.xx? Here is solution",
-        "score": 83,
+        "score": 85,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yuonpx/kstuff_ng_106_shuout_down_your_console_on_14xx/",
         "createdAt": "2026-12-27T09:44:48.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "[Release] Debrid Manager v2.2.7 – Direct disk image installs, a new Browse section and fixes for large streamed installs",
-        "score": 80,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yuihq6/release_debrid_manager_v227_direct_disk_image/",
-        "createdAt": "2026-12-27T03:40:44.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "[Release] Malice Menu and QoL Enhancements: GTA VI mod menu for PS5 with mission replay and your own music on the radio (1.003.001) (FW 14.23)",
-        "score": 67,
+        "score": 76,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yuoizy/release_malice_menu_and_qol_enhancements_gta_vi/",
         "createdAt": "2026-12-27T09:36:29.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "V7 Player: a free Stremio, IPTV, Jellyfin, Stalker/MAG & Local player for jailbroken PS4",
-        "score": 62,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yud0v3/v7_player_a_free_stremio_iptv_jellyfin_stalkermag/",
-        "createdAt": "2026-12-26T23:03:51.000Z"
+        "community": "PS5_Jailbreak",
+        "title": "Sunshine Garage for GTA VI on PS5",
+        "score": 71,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yuysqb/sunshine_garage_for_gta_vi_on_ps5/",
+        "createdAt": "2026-12-27T18:09:11.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "[Release] Porpoise 5.5 - GameCube and Wii on PS5, Now on the Newest Dolphin Core and Ready for 14.00-14.42",
+        "score": 65,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yv0ch0/release_porpoise_55_gamecube_and_wii_on_ps5_now/",
+        "createdAt": "2026-12-27T19:13:16.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Dcord 0.9.1 is out: Go Live on all PS5 firmwares up to 14.42, themes, other language support and many more",
-        "score": 57,
+        "score": 59,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yum2n9/dcord_091_is_out_go_live_on_all_ps5_firmwares_up/",
         "createdAt": "2026-12-27T07:03:14.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "Sunshine Garage for GTA VI on PS5",
-        "score": 55,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yuysqb/sunshine_garage_for_gta_vi_on_ps5/",
-        "createdAt": "2026-12-27T18:09:11.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "Kstuff-NG v1.06 out for 14.xx",
-        "score": 53,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yucldx/kstuffng_v106_out_for_14xx/",
-        "createdAt": "2026-12-26T22:43:08.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS5_Jailbreak",
         "title": "Adding the final touches",
-        "score": 51,
+        "score": 53,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yurci2/adding_the_final_touches/",
         "createdAt": "2026-12-27T12:29:34.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
+        "title": "14.00 Jailbreak best practices",
+        "score": 50,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yuyows/1400_jailbreak_best_practices/",
+        "createdAt": "2026-12-27T18:04:56.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "WHY ???",
+        "score": 49,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yustkl/why/",
+        "createdAt": "2026-12-27T13:48:14.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
         "title": "A quick tour of what's shipping in PS5RecompHub v1.0.0 - including a built-in interactive Quick Guide right inside the Web UI.",
-        "score": 46,
+        "score": 47,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yuge1y/a_quick_tour_of_whats_shipping_in_ps5recomphub/",
         "createdAt": "2026-12-27T01:49:23.000Z"
       },
@@ -191,17 +191,25 @@
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "FIFA 15 Local PS4 - Legacy15 BETA RELEASE",
-        "score": 41,
+        "score": 43,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yuf5qu/fifa_15_local_ps4_legacy15_beta_release/",
         "createdAt": "2026-12-27T00:46:25.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "[Release] Porpoise 5.5 - GameCube and Wii on PS5, Now on the Newest Dolphin Core and Ready for 14.00-14.42",
-        "score": 40,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yv0ch0/release_porpoise_55_gamecube_and_wii_on_ps5_now/",
-        "createdAt": "2026-12-27T19:13:16.000Z"
+        "community": "ps5homebrew",
+        "title": "Got ambilight working on a jb ps5 without sync box using wled and a payload i made with help of gemini. Video in comments",
+        "score": 38,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yv0adp/got_ambilight_working_on_a_jb_ps5_without_sync/",
+        "createdAt": "2026-12-27T19:10:45.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "Use your front USB c port as display port on PS5",
+        "score": 37,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yv33o1/use_your_front_usb_c_port_as_display_port_on_ps5/",
+        "createdAt": "2026-12-27T21:12:19.000Z"
       },
       {
         "platform": "Reddit",
@@ -215,79 +223,47 @@
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "Hollow Knight 2-Player Mod for PS4",
-        "score": 35,
+        "score": 36,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yund53/hollow_knight_2player_mod_for_ps4/",
         "createdAt": "2026-12-27T08:22:18.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "WHY ???",
-        "score": 35,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yustkl/why/",
-        "createdAt": "2026-12-27T13:48:14.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "Rockstar Table Tennis has been fully decompiled with online multiplayer restored",
-        "score": 29,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yuhcnd/rockstar_table_tennis_has_been_fully_decompiled/",
-        "createdAt": "2026-12-27T02:40:02.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "Got ambilight working on a jb ps5 without sync box using wled and a payload i made with help of gemini. Video in comments",
-        "score": 27,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yv0adp/got_ambilight_working_on_a_jb_ps5_without_sync/",
-        "createdAt": "2026-12-27T19:10:45.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "i have a simple question guys !!",
-        "score": 24,
+        "score": 31,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yux93e/i_have_a_simple_question_guys/",
         "createdAt": "2026-12-27T17:04:28.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "Leonida Enhanced Edition 3.1.0: Prone, 13 weathers by name, no more yellow tint!",
-        "score": 24,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yuavew/leonida_enhanced_edition_310_prone_13_weathers_by/",
-        "createdAt": "2026-12-26T21:21:44.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps4homebrew",
-        "title": "BOIII Client has released for PS4 & 5",
-        "score": 23,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yuc6x0/boiii_client_has_released_for_ps4_5/",
-        "createdAt": "2026-12-26T22:23:38.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "[Release] Add Linux + Switch Linux: install a second Linux on your PS5 and switch between them, no PC needed",
-        "score": 17,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yujn99/release_add_linux_switch_linux_install_a_second/",
-        "createdAt": "2026-12-27T04:43:42.000Z"
+        "title": "Rockstar Table Tennis has been fully decompiled with online multiplayer restored",
+        "score": 30,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yuhcnd/rockstar_table_tennis_has_been_fully_decompiled/",
+        "createdAt": "2026-12-27T02:40:02.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS4Mods",
         "title": "What the hell happened?",
-        "score": 16,
+        "score": 18,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yup7sl/que_mierda_paso/",
         "createdAt": "2026-12-27T10:18:39.000Z"
       },
       {
         "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "Working on a PS5 UI revamp to keep our collections organized (looking for help)",
+        "score": 17,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yv2cjx/working_on_a_ps5_ui_revamp_to_keep_our/",
+        "createdAt": "2026-12-27T20:38:56.000Z"
+      },
+      {
+        "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "Check out the new xAvatar Maker (388kb, free, offline)",
-        "score": 15,
+        "score": 16,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yun558/check_out_the_new_xavatar_maker_388kb_free_offline/",
         "createdAt": "2026-12-27T08:08:39.000Z"
       },
@@ -295,15 +271,31 @@
         "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "GTA VI is now fully playable in European Portuguese (pt-PT) on jailbroken PS5 — plus the Leonida menu translated",
-        "score": 13,
+        "score": 16,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yuscab/gta_vi_is_now_fully_playable_in_european/",
         "createdAt": "2026-12-27T13:23:18.000Z"
       },
       {
         "platform": "Reddit",
         "community": "ps5homebrew",
+        "title": "[Release] Add Linux + Switch Linux: install a second Linux on your PS5 and switch between them, no PC needed",
+        "score": 15,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yujn99/release_add_linux_switch_linux_install_a_second/",
+        "createdAt": "2026-12-27T04:43:42.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "I built a garage app for the in-game phone in GTA VI on PS5",
+        "score": 14,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yuybhi/i_built_a_garage_app_for_the_ingame_phone_in_gta/",
+        "createdAt": "2026-12-27T17:49:42.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
         "title": "How to preserve access to legally purchased games on a jailbroken PS5 (FW 14.42)?",
-        "score": 13,
+        "score": 14,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yuifxu/how_to_preserve_access_to_legally_purchased_games/",
         "createdAt": "2026-12-27T03:38:05.000Z"
       },
@@ -311,17 +303,9 @@
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "Steam version of touhou 6 works great on OrbisDesk",
-        "score": 12,
+        "score": 11,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yurx5l/steam_version_of_touhou_6_works_great_on_orbisdesk/",
         "createdAt": "2026-12-27T13:01:19.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "I built a garage app for the in-game phone in GTA VI on PS5",
-        "score": 12,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yuybhi/i_built_a_garage_app_for_the_ingame_phone_in_gta/",
-        "createdAt": "2026-12-27T17:49:42.000Z"
       },
       {
         "platform": "Reddit",
@@ -359,7 +343,7 @@
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "How can I unlock full rooster in mk 11 ?",
-        "score": 7,
+        "score": 9,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yupigj/how_can_i_unlock_full_rooster_in_mk_11/",
         "createdAt": "2026-12-27T10:37:26.000Z"
       },
@@ -367,71 +351,39 @@
         "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "New profile for Jb",
-        "score": 7,
+        "score": 8,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yuw1nc/new_profile_for_jb/",
         "createdAt": "2026-12-27T16:13:38.000Z"
       },
       {
         "platform": "Reddit",
         "community": "ps5homebrew",
+        "title": "Need help with JB 14.40 fw",
+        "score": 6,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yv3j5w/need_help_with_jb_1440_fw/",
+        "createdAt": "2026-12-27T21:31:05.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
         "title": "PlayStation’s updated Privacy Policy allows personal data to be used for AI training. Where is our right to refuse?",
-        "score": 7,
+        "score": 6,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yutpej/playstations_updated_privacy_policy_allows/",
         "createdAt": "2026-12-27T14:30:03.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Any good sites to download jailbroken ps4 games ??",
-        "score": 7,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yuarkv/any_good_sites_to_download_jailbroken_ps4_games/",
-        "createdAt": "2026-12-26T21:16:52.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps4homebrew",
-        "title": "Is there a PS5SX3 type emulator that runs physical ps3 disc but for PS4 ?",
-        "score": 6,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yulew2/is_there_a_ps5sx3_type_emulator_that_runs/",
-        "createdAt": "2026-12-27T06:24:06.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "Kraken mount vs shadowmount+?",
+        "title": "Struggling to get VCFG running base ps4?",
         "score": 5,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yuusjq/kraken_mount_vs_shadowmount/",
-        "createdAt": "2026-12-27T15:19:00.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "I think its time for my ps5 to get hit with El Nino..",
-        "score": 5,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yuebsl/i_think_its_time_for_my_ps5_to_get_hit_with_el/",
-        "createdAt": "2026-12-27T00:05:26.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Can someone explain please?",
-        "score": 5,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yui0xs/can_someone_explain_please/",
-        "createdAt": "2026-12-27T03:15:18.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "Release KyberNow 0.12.1 · MonsieurNours/kybernow",
-        "score": 4,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yuwpv4/release_kybernow_0121_monsieurnourskybernow/",
-        "createdAt": "2026-12-27T16:42:29.000Z"
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yv46vy/struggling_to_get_vcfg_running_base_ps4/",
+        "createdAt": "2026-12-27T22:00:40.000Z"
       },
       {
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "ps4 controller on emulated games",
-        "score": 4,
+        "score": 5,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yunlvq/ps4_controller_on_emulated_games/",
         "createdAt": "2026-12-27T08:37:34.000Z"
       },
@@ -439,9 +391,57 @@
         "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "[Release] Dcord 0.9.1 is out: Go Live on all PS5 firmwares up to 14.42, themes, other language support and many more",
-        "score": 4,
+        "score": 5,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yum7cq/release_dcord_091_is_out_go_live_on_all_ps5/",
         "createdAt": "2026-12-27T07:11:03.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "Running Dcord PS4 on GoldHEN - Unofficial Discord Client",
+        "score": 5,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yv32dz/running_dcord_ps4_on_goldhen_unofficial_discord/",
+        "createdAt": "2026-12-27T21:10:44.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "V7 Player: a free Stremio, IPTV, Jellyfin, Stalker/MAG & Local player for jailbroken PS4",
+        "score": 5,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yv0tx6/v7_player_a_free_stremio_iptv_jellyfin_stalkermag/",
+        "createdAt": "2026-12-27T19:34:00.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "Hello everyone I recently noticed that the archive pages hosting the pkg for ps4 games ar all down it it a problem that I only encountered if yes then can some of you please share other website where I can download pkg from",
+        "score": 5,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yuxrxh/hello_everyone_i_recently_noticed_that_the/",
+        "createdAt": "2026-12-27T17:26:40.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "Is there a PS5SX3 type emulator that runs physical ps3 disc but for PS4 ?",
+        "score": 4,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yulew2/is_there_a_ps5sx3_type_emulator_that_runs/",
+        "createdAt": "2026-12-27T06:24:06.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "RDR2 not running on 5.05",
+        "score": 4,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yv00gh/rdr2_not_running_on_505/",
+        "createdAt": "2026-12-27T18:59:24.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "Can someone explain please?",
+        "score": 4,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yui0xs/can_someone_explain_please/",
+        "createdAt": "2026-12-27T03:15:18.000Z"
       },
       {
         "platform": "Reddit",
@@ -454,18 +454,34 @@
       {
         "platform": "Reddit",
         "community": "PS4Mods",
-        "title": "Hello everyone I recently noticed that the archive pages hosting the pkg for ps4 games ar all down it it a problem that I only encountered if yes then can some of you please share other website where I can download pkg from",
+        "title": "I think its time for my ps5 to get hit with El Nino..",
         "score": 3,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yuxrxh/hello_everyone_i_recently_noticed_that_the/",
-        "createdAt": "2026-12-27T17:26:40.000Z"
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yuebsl/i_think_its_time_for_my_ps5_to_get_hit_with_el/",
+        "createdAt": "2026-12-27T00:05:26.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS4Mods",
-        "title": "V7 Player: a free Stremio, IPTV, Jellyfin, Stalker/MAG & Local player for jailbroken PS4",
+        "title": "Buying PS4 Today, Options with FW",
         "score": 3,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yv0tx6/v7_player_a_free_stremio_iptv_jellyfin_stalkermag/",
-        "createdAt": "2026-12-27T19:34:00.000Z"
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yulz4j/buying_ps4_today_options_with_fw/",
+        "createdAt": "2026-12-27T06:57:32.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "Release KyberNow 0.12.1 · MonsieurNours/kybernow",
+        "score": 2,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yuwpv4/release_kybernow_0121_monsieurnourskybernow/",
+        "createdAt": "2026-12-27T16:42:29.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "Release KyberNow 0.12.1 · MonsieurNours/kybernow",
+        "score": 2,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yuwq17/release_kybernow_0121_monsieurnourskybernow/",
+        "createdAt": "2026-12-27T16:42:41.000Z"
       },
       {
         "platform": "Reddit",
@@ -486,14 +502,6 @@
       {
         "platform": "Reddit",
         "community": "PS4Mods",
-        "title": "Buying PS4 Today, Options with FW",
-        "score": 2,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yulz4j/buying_ps4_today_options_with_fw/",
-        "createdAt": "2026-12-27T06:57:32.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS4Mods",
         "title": "Algúna solución para poder crear otro usuario en la tienda infinity si mis datos se me olvidaron??",
         "score": 2,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yuj2zu/algúna_solución_para_poder_crear_otro_usuario_en/",
@@ -502,34 +510,26 @@
       {
         "platform": "Reddit",
         "community": "PS4Mods",
-        "title": "PS4 GT7 ONLINE (How)",
+        "title": "ajuda com ps4 fat",
         "score": 1,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yv1626/ps4_gt7_online_how/",
-        "createdAt": "2026-12-27T19:48:23.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Release KyberNow 0.12.1 · MonsieurNours/kybernow",
-        "score": 1,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yuwq17/release_kybernow_0121_monsieurnourskybernow/",
-        "createdAt": "2026-12-27T16:42:41.000Z"
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yv2iwj/ajuda_com_ps4_fat/",
+        "createdAt": "2026-12-27T20:46:51.000Z"
       }
     ],
     "topOverall": {
       "platform": "Reddit",
-      "community": "PS5_Jailbreak",
-      "title": "Leonida Enhanced Edition 3.1.0: Prone, 13 weathers by name, no more yellow tint!",
-      "score": 1217,
-      "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yuagyd/leonida_enhanced_edition_310_prone_13_weathers_by/",
-      "createdAt": "2026-12-26T21:03:07.000Z"
+      "community": "ps4homebrew",
+      "title": "GTA 4 on PS4 Pro!",
+      "score": 238,
+      "url": "https://www.reddit.com/r/ps4homebrew/comments/1yut9bw/gta_4_on_ps4_pro/",
+      "createdAt": "2026-12-27T14:08:57.000Z"
     },
     "topByCommunity": {
       "ps4homebrew": {
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "GTA 4 on PS4 Pro!",
-        "score": 197,
+        "score": 238,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yut9bw/gta_4_on_ps4_pro/",
         "createdAt": "2026-12-27T14:08:57.000Z"
       },
@@ -537,17 +537,17 @@
         "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "Freedom of jailbreak makes you actually use your own hardware, as you please",
-        "score": 167,
+        "score": 179,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yuh2k5/freedom_of_jailbreak_make_u_actually_use_your_own/",
         "createdAt": "2026-12-27T02:25:07.000Z"
       },
       "PS5_Jailbreak": {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "Leonida Enhanced Edition 3.1.0: Prone, 13 weathers by name, no more yellow tint!",
-        "score": 1217,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yuagyd/leonida_enhanced_edition_310_prone_13_weathers_by/",
-        "createdAt": "2026-12-26T21:03:07.000Z"
+        "title": "custom PSN Server on 11.60",
+        "score": 207,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yurtmf/custom_psn_server_on_1160/",
+        "createdAt": "2026-12-27T12:56:39.000Z"
       },
       "PS4Hacks2": null,
       "PS4Jailbreak": null,
@@ -555,7 +555,7 @@
         "platform": "Reddit",
         "community": "PS4Mods",
         "title": "What the hell happened?",
-        "score": 16,
+        "score": 18,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yup7sl/que_mierda_paso/",
         "createdAt": "2026-12-27T10:18:39.000Z"
       }
@@ -597,18 +597,9 @@
     "posts": [
       {
         "platform": "Bluesky",
-        "community": "following:Consolefacts",
-        "title": "PS5 News:\n\nEchostretch has released a new official build of kstuff that works up to 14.42!\n\ngithub.com/EchoStretch/...",
-        "score": 4,
-        "url": "https://bsky.app/profile/consolefacts.bsky.social/post/3n5ma4ubj5224",
-        "createdAt": "2026-12-26T23:08:45.441Z",
-        "key": "at://did:plc:u5543hkwxyhmhegvrqqovz74/app.bsky.feed.post/3n5ma4ubj5224:bafyreicnsqwna5zodtkwwxl7gahoorzoewxbunn2keq57qtgzluwmttgvi"
-      },
-      {
-        "platform": "Bluesky",
         "community": "following:dravszoo.bsky.social",
         "title": "➭ NEW PS4 FPKG Games 🧐",
-        "score": 3,
+        "score": 4,
         "url": "https://bsky.app/profile/dravszoo.bsky.social/post/3n5ndhx4yc22j",
         "createdAt": "2026-12-27T09:41:21.442Z",
         "key": "at://did:plc:6zbijuxht2yrnxztqwnprcm7/app.bsky.feed.post/3n5ndhx4yc22j:bafyreifsr75b7gelw62saspglodw77csuqel5e2nvgr4bg3l3jwps5m3ee"
@@ -652,6 +643,15 @@
       {
         "platform": "Bluesky",
         "community": "following:Consolefacts",
+        "title": "PS5 News:\n\nWe now know the reason why mod menus haven't been working on the retail version of GTA 6 on 14.42.\n\nThis affects all games on that firmware. Same reason we can't dump games either right now.\n\ntwitter-thread.com/t/2137249174...",
+        "score": 0,
+        "url": "https://bsky.app/profile/consolefacts.bsky.social/post/3n5oky4akmk22",
+        "createdAt": "2026-12-27T21:28:15.149Z",
+        "key": "at://did:plc:u5543hkwxyhmhegvrqqovz74/app.bsky.feed.post/3n5oky4akmk22:bafyreihv7k55l3vbpgmpgo6psnsjxmsi46vjrqewfyiwkgffxrb5qce5qe"
+      },
+      {
+        "platform": "Bluesky",
+        "community": "following:Consolefacts",
         "title": "PS5 News:\n\nMaj0r has updated his cheatrunner payload!\n\nNow works all the way up to 14.42\n\ngithub.com/notmaj0r/Che...",
         "score": 0,
         "url": "https://bsky.app/profile/consolefacts.bsky.social/post/3n5nrfn7lf227",
@@ -661,12 +661,12 @@
     ],
     "topOverall": {
       "platform": "Bluesky",
-      "community": "following:Consolefacts",
-      "title": "PS5 News:\n\nEchostretch has released a new official build of kstuff that works up to 14.42!\n\ngithub.com/EchoStretch/...",
+      "community": "following:dravszoo.bsky.social",
+      "title": "➭ NEW PS4 FPKG Games 🧐",
       "score": 4,
-      "url": "https://bsky.app/profile/consolefacts.bsky.social/post/3n5ma4ubj5224",
-      "createdAt": "2026-12-26T23:08:45.441Z",
-      "key": "at://did:plc:u5543hkwxyhmhegvrqqovz74/app.bsky.feed.post/3n5ma4ubj5224:bafyreicnsqwna5zodtkwwxl7gahoorzoewxbunn2keq57qtgzluwmttgvi"
+      "url": "https://bsky.app/profile/dravszoo.bsky.social/post/3n5ndhx4yc22j",
+      "createdAt": "2026-12-27T09:41:21.442Z",
+      "key": "at://did:plc:6zbijuxht2yrnxztqwnprcm7/app.bsky.feed.post/3n5ndhx4yc22j:bafyreifsr75b7gelw62saspglodw77csuqel5e2nvgr4bg3l3jwps5m3ee"
     },
     "sources": [
       {
