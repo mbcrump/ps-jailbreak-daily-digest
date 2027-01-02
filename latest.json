@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2027-01-01T22:27:24.041Z",
-  "runTimePacific": "01/01/2027, 14:27 PST",
-  "windowStartPacific": "12/31/2026, 14:27 PST",
-  "windowEndPacific": "01/01/2027, 14:27 PST",
+  "generatedAt": "2027-01-02T00:55:38.933Z",
+  "runTimePacific": "01/01/2027, 16:55 PST",
+  "windowStartPacific": "12/31/2026, 16:55 PST",
+  "windowEndPacific": "01/01/2027, 16:55 PST",
   "status": "partial",
   "youtube": {
     "latest": {
       "platform": "YouTube",
       "community": "Console Hacks & Homebrew | Michael Crump",
-      "title": "PSP Games on PlayStation Portal! Q-HEN Offline Demo",
-      "url": "https://www.youtube.com/watch?v=yRyXupczDM0",
-      "createdAt": "2027-01-01T20:13:49.000Z"
+      "title": "My PlayStation Portal Runs Android 15! Q-HEN Apps Demo",
+      "url": "https://www.youtube.com/watch?v=XparSZzKQIg",
+      "createdAt": "2027-01-01T23:00:37.000Z"
     },
     "latestHomebrewNews": null,
     "sources": [
@@ -31,33 +31,25 @@
     "posts": [
       {
         "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "Happy New ACTION Year! 🎆 ONE ActionSTORE coming: PS1 + PS2 + PS3 + Switch, 19,061 games, FREE — no paywall, ever",
-        "score": 830,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yyqfyw/happy_new_action_year_one_actionstore_coming_ps1/",
-        "createdAt": "2027-01-01T09:18:40.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "Play has no limit",
-        "score": 804,
+        "score": 922,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyp1w6/play_has_no_limit/",
         "createdAt": "2027-01-01T07:46:43.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "I've learned my lesson",
-        "score": 515,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yyh9tv/ive_learned_my_lesson/",
-        "createdAt": "2026-12-31T23:52:23.000Z"
+        "community": "ps5homebrew",
+        "title": "Happy New ACTION Year! 🎆 ONE ActionSTORE coming: PS1 + PS2 + PS3 + Switch, 19,061 games, FREE — no paywall, ever",
+        "score": 894,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yyqfyw/happy_new_action_year_one_actionstore_coming_ps1/",
+        "createdAt": "2027-01-01T09:18:40.000Z"
       },
       {
         "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "This is INSANE!",
-        "score": 378,
+        "score": 400,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yynjrv/this_is_insane/",
         "createdAt": "2027-01-01T06:08:05.000Z"
       },
@@ -65,7 +57,7 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Alternative PSN for jailbroken PS5s?",
-        "score": 233,
+        "score": 248,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yyjgq2/alternative_psn_for_jailbroken_ps5s/",
         "createdAt": "2027-01-01T01:55:50.000Z"
       },
@@ -73,7 +65,7 @@
         "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "😁",
-        "score": 172,
+        "score": 191,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yywk10/_/",
         "createdAt": "2027-01-01T15:14:28.000Z"
       },
@@ -81,7 +73,7 @@
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "I think this belongs here",
-        "score": 171,
+        "score": 184,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyoldw/i_think_this_belongs_here/",
         "createdAt": "2027-01-01T07:15:06.000Z"
       },
@@ -89,23 +81,15 @@
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "In case you missed it",
-        "score": 150,
+        "score": 162,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yykwnd/in_case_you_missed_it/",
         "createdAt": "2027-01-01T03:22:39.000Z"
       },
       {
         "platform": "Reddit",
         "community": "ps5homebrew",
-        "title": "QSSR on base PS5s (unsupported games, lower FWs)",
-        "score": 83,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yyihpo/qssr_on_base_ps5s_unsupported_games_lower_fws/",
-        "createdAt": "2027-01-01T00:57:53.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
         "title": "ONE ActionSTORE homebrew app released for jailbroken PS5",
-        "score": 78,
+        "score": 101,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yz3nen/one_actionstore_homebrew_app_released_for/",
         "createdAt": "2027-01-01T20:14:52.000Z"
       },
@@ -113,17 +97,25 @@
         "platform": "Reddit",
         "community": "PS4Mods",
         "title": "Turned my jailbroken PS4 into a PS5 (Custom UI + GTA VI setup)",
-        "score": 75,
+        "score": 84,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yys27f/turned_my_jailbroken_ps4_into_a_ps5_custom_ui_gta/",
         "createdAt": "2027-01-01T11:06:41.000Z"
       },
       {
         "platform": "Reddit",
         "community": "ps5homebrew",
-        "title": "Full Auto JB - Wake Up A Powered Off PS5",
-        "score": 64,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yylbdu/full_auto_jb_wake_up_a_powered_off_ps5/",
-        "createdAt": "2027-01-01T03:47:59.000Z"
+        "title": "QSSR on base PS5s (unsupported games, lower FWs)",
+        "score": 82,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yyihpo/qssr_on_base_ps5s_unsupported_games_lower_fws/",
+        "createdAt": "2027-01-01T00:57:53.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "the ultimate portal",
+        "score": 66,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yyy356/the_ultimate_portal/",
+        "createdAt": "2027-01-01T16:22:27.000Z"
       },
       {
         "platform": "Reddit",
@@ -137,103 +129,87 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Full Auto JB - Wake PS5 While Powered Off.",
-        "score": 59,
+        "score": 63,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yylap0/full_auto_jb_wake_ps5_while_powered_off/",
         "createdAt": "2027-01-01T03:46:45.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "the ultimate portal",
-        "score": 52,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yyy356/the_ultimate_portal/",
-        "createdAt": "2027-01-01T16:22:27.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "How I feel installing any homebrew on my PS4:",
-        "score": 51,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyhyvs/how_i_feel_installing_any_homebrew_on_my_ps4/",
-        "createdAt": "2027-01-01T00:27:30.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps5homebrew",
-        "title": "PS5 SaveGuard v0.9.1 – automatic save backups, safe restores, and native Re-Region (Beta)",
-        "score": 38,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yys2yj/ps5_saveguard_v091_automatic_save_backups_safe/",
-        "createdAt": "2027-01-01T11:08:02.000Z"
+        "title": "Full Auto JB - Wake Up A Powered Off PS5",
+        "score": 62,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yylbdu/full_auto_jb_wake_up_a_powered_off_ps5/",
+        "createdAt": "2027-01-01T03:47:59.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "MarioKart 8 PS4 works flawlessly",
+        "score": 62,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yz74q8/mariokart_8_ps4_works_flawlessly/",
+        "createdAt": "2027-01-01T22:48:25.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "Ever thought \"man, I wish my space heater could mine bitcoin\"? PS5 Block Heater is for you!",
-        "score": 37,
+        "score": 44,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yz0pf7/ever_thought_man_i_wish_my_space_heater_could/",
         "createdAt": "2027-01-01T18:12:02.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "PS3 DualShock 3 and Blu-ray Remote working over Bluetooth on a jailbroken PS5 (free, open source)",
-        "score": 36,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yyj0rr/ps3_dualshock_3_and_bluray_remote_working_over/",
-        "createdAt": "2027-01-01T01:28:47.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "PS5 14.00–14.42 Jailbreak + OpenLeonida v0.8.0 (Open-Source) — Full Step-by-Step Setup & 14-Category Tour",
-        "score": 34,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yygt88/ps5_14001442_jailbreak_openleonida_v080/",
-        "createdAt": "2026-12-31T23:26:38.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "Bleach Soul Resurrection on PS4",
-        "score": 33,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyo9ql/bleach_soul_resurrection_on_ps4/",
-        "createdAt": "2027-01-01T06:54:33.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "[BETA] Introducing BetterPS5 v0.1.0: An all-in-one payload with a new custom home screen & menu, a built-in homebrew store, app updates and much more",
-        "score": 32,
+        "score": 41,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yz1vlg/beta_introducing_betterps5_v010_an_allinone/",
         "createdAt": "2027-01-01T19:00:18.000Z"
       },
       {
         "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "[RELEASE] Leonida Duo 0.12.4 — story co-op for up to four jailbroken PS5s, testers wanted",
+        "score": 40,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yz7tov/release_leonida_duo_0124_story_coop_for_up_to/",
+        "createdAt": "2027-01-01T23:19:39.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "PS3 DualShock 3 and Blu-ray Remote working over Bluetooth on a jailbroken PS5 (free, open source)",
+        "score": 38,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yyj0rr/ps3_dualshock_3_and_bluray_remote_working_over/",
+        "createdAt": "2027-01-01T01:28:47.000Z"
+      },
+      {
+        "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "[UPDATE]Ps5 launcher for ps4 v3.0",
-        "score": 30,
+        "score": 36,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyy4ku/updateps5_launcher_for_ps4_v30/",
         "createdAt": "2027-01-01T16:24:11.000Z"
       },
       {
         "platform": "Reddit",
         "community": "ps5homebrew",
-        "title": "PlayPod 2.0 is OUT! AirPlay, DualSense speaker playback, synced lyrics and a native PS5 Now Playing card",
-        "score": 28,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yygo8i/playpod_20_is_out_airplay_dualsense_speaker/",
-        "createdAt": "2026-12-31T23:18:54.000Z"
+        "title": "PS5 SaveGuard v0.9.1 – automatic save backups, safe restores, and native Re-Region (Beta)",
+        "score": 36,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yys2yj/ps5_saveguard_v091_automatic_save_backups_safe/",
+        "createdAt": "2027-01-01T11:08:02.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "Release - Beamng mod enabler 1.0",
-        "score": 28,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yyfyu6/release_beamng_mod_enabler_10/",
-        "createdAt": "2026-12-31T22:40:02.000Z"
+        "community": "ps4homebrew",
+        "title": "Bleach Soul Resurrection on PS4",
+        "score": 34,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyo9ql/bleach_soul_resurrection_on_ps4/",
+        "createdAt": "2027-01-01T06:54:33.000Z"
       },
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "PS5 Saveguard",
-        "score": 27,
+        "score": 32,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yyw3ax/ps5_saveguard/",
         "createdAt": "2027-01-01T14:53:18.000Z"
       },
@@ -241,7 +217,7 @@
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "[Release] NULL_store 1.2.0 - Improved download performance",
-        "score": 26,
+        "score": 29,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyynlh/release_null_store_120_improved_download/",
         "createdAt": "2027-01-01T16:47:01.000Z"
       },
@@ -249,17 +225,25 @@
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
         "title": "[Update] BeamNG Mod Enabler PS5 v1.0.3 – In-Game Mod Repository, 11,000+ Mods & Controller Support",
-        "score": 25,
+        "score": 27,
         "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yz28jb/update_beamng_mod_enabler_ps5_v103_ingame_mod/",
         "createdAt": "2027-01-01T19:15:05.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "Didn't played since 15 years",
+        "community": "PS5_Jailbreak",
+        "title": "Release QSSR + ViceFX v0.1.0 · gangouskhan/QSSR-ViceFX",
+        "score": 23,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yz43tl/release_qssr_vicefx_v010_gangouskhanqssrvicefx/",
+        "createdAt": "2027-01-01T20:34:34.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "FPKGs with backports included",
         "score": 22,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yyi2a0/didnt_played_since_15_years/",
-        "createdAt": "2027-01-01T00:32:44.000Z"
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yypvwf/fpkgs_with_backports_included/",
+        "createdAt": "2027-01-01T08:41:23.000Z"
       },
       {
         "platform": "Reddit",
@@ -272,18 +256,18 @@
       {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "FPKGs with backports included",
-        "score": 20,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yypvwf/fpkgs_with_backports_included/",
-        "createdAt": "2027-01-01T08:41:23.000Z"
+        "title": "yTUNE5 - YT Music without interruptions",
+        "score": 21,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yyizpi/ytune5_yt_music_without_interruptions/",
+        "createdAt": "2027-01-01T01:26:55.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "yTUNE5 - YT Music without interruptions",
+        "community": "ps4homebrew",
+        "title": "Turned my jailbroken PS4 into a PS5 (Custom UI)",
         "score": 20,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yyizpi/ytune5_yt_music_without_interruptions/",
-        "createdAt": "2027-01-01T01:26:55.000Z"
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyu3yt/turned_my_jailbroken_ps4_into_a_ps5_custom_ui/",
+        "createdAt": "2027-01-01T13:11:41.000Z"
       },
       {
         "platform": "Reddit",
@@ -295,19 +279,27 @@
       },
       {
         "platform": "Reddit",
-        "community": "PS5_Jailbreak",
-        "title": "Release QSSR + ViceFX v0.1.0 · gangouskhan/QSSR-ViceFX",
+        "community": "ps4homebrew",
+        "title": "Nightjar for PS4: stream your PC to a jailbroken PS4 (1080p hardware decoding), made by Claude",
         "score": 16,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yz43tl/release_qssr_vicefx_v010_gangouskhanqssrvicefx/",
-        "createdAt": "2027-01-01T20:34:34.000Z"
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyyanz/nightjar_for_ps4_stream_your_pc_to_a_jailbroken/",
+        "createdAt": "2027-01-01T16:31:31.000Z"
       },
       {
         "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "Nightjar for PS4: stream your PC to a jailbroken PS4 (1080p hardware decoding), made by Claude",
+        "community": "PS5_Jailbreak",
+        "title": "GitHub - gangouskhan/Massive-Effect-PS5: Unofficial Mass Effect (2007) Xbox 360 static recompilation for PS5 homebrew. Requires your own compatible disc backup.",
         "score": 12,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyyanz/nightjar_for_ps4_stream_your_pc_to_a_jailbroken/",
-        "createdAt": "2027-01-01T16:31:31.000Z"
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yz7fo9/github_gangouskhanmassiveeffectps5_unofficial/",
+        "createdAt": "2027-01-01T23:02:00.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS5_Jailbreak",
+        "title": "The Legend of Zelda Ocarina of Time completed with Longshot Oberon, great game! Now time for Majora's Mask using the Ship of Harkinian 2 recomp!",
+        "score": 12,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yz0zas/the_legend_of_zelda_ocarina_of_time_completed/",
+        "createdAt": "2027-01-01T18:23:27.000Z"
       },
       {
         "platform": "Reddit",
@@ -319,49 +311,9 @@
       },
       {
         "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "Eymenhuda Autoloader Now Works Reliably with Version 1.0.8!",
-        "score": 11,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yygdg5/eymenhuda_autoloader_now_works_reliably_with/",
-        "createdAt": "2026-12-31T23:02:30.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "Turned my jailbroken PS4 into a PS5 (Custom UI)",
-        "score": 10,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyu3yt/turned_my_jailbroken_ps4_into_a_ps5_custom_ui/",
-        "createdAt": "2027-01-01T13:11:41.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "[Alpha] Split-screen co-op for the Resident Evil 3 remake, running natively on PS5: player 2 joins as Carlos",
-        "score": 9,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yyngog/alpha_splitscreen_coop_for_the_resident_evil_3/",
-        "createdAt": "2027-01-01T06:02:35.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps5homebrew",
-        "title": "My officially owned games stopped working recently with a launch error code 2136735732, this is my only ps5 and had licences before I took it offline, and these games worked a week ago",
-        "score": 9,
-        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yz07pk/my_officially_owned_games_stopped_working/",
-        "createdAt": "2027-01-01T17:52:14.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "No breath of the wild port ?",
-        "score": 8,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yz0czh/no_breath_of_the_wild_port/",
-        "createdAt": "2027-01-01T17:58:15.000Z"
-      },
-      {
-        "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "Left4dead2 port",
-        "score": 8,
+        "score": 11,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyukvf/left4dead2_port/",
         "createdAt": "2027-01-01T13:38:03.000Z"
       },
@@ -369,9 +321,57 @@
         "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "PS5SX3 Working Games Thread",
-        "score": 8,
+        "score": 11,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yz0k1i/ps5sx3_working_games_thread/",
         "createdAt": "2027-01-01T18:05:54.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "No breath of the wild port ?",
+        "score": 10,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yz0czh/no_breath_of_the_wild_port/",
+        "createdAt": "2027-01-01T17:58:15.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "[Alpha] Split-screen co-op for the Resident Evil 3 remake, running natively on PS5: player 2 joins as Carlos",
+        "score": 10,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yyngog/alpha_splitscreen_coop_for_the_resident_evil_3/",
+        "createdAt": "2027-01-01T06:02:35.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "My officially owned games stopped working recently with a launch error code 2136735732, this is my only ps5 and had licences before I took it offline, and these games worked a week ago",
+        "score": 10,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yz07pk/my_officially_owned_games_stopped_working/",
+        "createdAt": "2027-01-01T17:52:14.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "Successfully installed Android 15 (Q-HEN) on my PlayStation Portal using Windows 10 – Issues, solutions and first impressions!",
+        "score": 9,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yys16i/successfully_installed_android_15_qhen_on_my/",
+        "createdAt": "2027-01-01T11:04:46.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "Lost save data",
+        "score": 8,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yykzcf/lost_save_data/",
+        "createdAt": "2027-01-01T03:27:21.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "yTUNE5 - YT Music without interruptions",
+        "score": 8,
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yyj0eb/ytune5_yt_music_without_interruptions/",
+        "createdAt": "2027-01-01T01:28:09.000Z"
       },
       {
         "platform": "Reddit",
@@ -384,10 +384,18 @@
       {
         "platform": "Reddit",
         "community": "ps4homebrew",
-        "title": "Lost save data",
+        "title": "Happy new year",
+        "score": 7,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyx7wn/happy_new_year/",
+        "createdAt": "2027-01-01T15:45:13.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps5homebrew",
+        "title": "[Release] OmniPad-Haptics v1.7.9 - PS5 DualSense haptics translation for third-party controllers (OmniPad-CE fork)",
         "score": 5,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yykzcf/lost_save_data/",
-        "createdAt": "2027-01-01T03:27:21.000Z"
+        "url": "https://www.reddit.com/r/ps5homebrew/comments/1yyysji/release_omnipadhaptics_v179_ps5_dualsense_haptics/",
+        "createdAt": "2027-01-01T16:52:50.000Z"
       },
       {
         "platform": "Reddit",
@@ -400,26 +408,58 @@
       {
         "platform": "Reddit",
         "community": "ps4homebrew",
-        "title": "Happy new year",
+        "title": "Guys is the portal 2 port on the homebrew store any good?",
         "score": 4,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyx7wn/happy_new_year/",
-        "createdAt": "2027-01-01T15:45:13.000Z"
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyt8vy/guys_is_the_portal_2_port_on_the_homebrew_store/",
+        "createdAt": "2027-01-01T12:21:51.000Z"
       },
       {
         "platform": "Reddit",
         "community": "ps4homebrew",
-        "title": "How much better is ps4 pro for frame gen?",
-        "score": 4,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyi2ns/how_much_better_is_ps4_pro_for_frame_gen/",
-        "createdAt": "2027-01-01T00:33:22.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "ps4homebrew",
-        "title": "Do you guys think ffvii rebirth can be recompiled?",
+        "title": "Trying to recover purchased, discontinued theme.",
         "score": 3,
-        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yz5xmt/do_you_guys_think_ffvii_rebirth_can_be_recompiled/",
-        "createdAt": "2027-01-01T21:54:31.000Z"
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyy06w/trying_to_recover_purchased_discontinued_theme/",
+        "createdAt": "2027-01-01T16:18:59.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "ps4homebrew",
+        "title": "help to share an app",
+        "score": 3,
+        "url": "https://www.reddit.com/r/ps4homebrew/comments/1yz8dtl/help_to_share_an_app/",
+        "createdAt": "2027-01-01T23:46:19.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "PS4 jailbreak interest, easiest way? Any good games? I’m new to this",
+        "score": 3,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yz7vju/ps4_jailbreak_interest_easiest_way_any_good_games/",
+        "createdAt": "2027-01-01T23:21:56.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "Playstation 4 Jailbreak help",
+        "score": 3,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yyzfsh/playstation_4_jailbreak_help/",
+        "createdAt": "2027-01-01T17:19:30.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "[UPDATE]Ps5 launcher for ps4 v3.0",
+        "score": 3,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yyy4v3/updateps5_launcher_for_ps4_v30/",
+        "createdAt": "2027-01-01T16:24:33.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "Desaparece el cursor cuando quiero instalar algo en OrbisWeb",
+        "score": 3,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yyws0a/desaparece_el_cursor_cuando_quiero_instalar_algo/",
+        "createdAt": "2027-01-01T15:24:51.000Z"
       },
       {
         "platform": "Reddit",
@@ -432,26 +472,10 @@
       {
         "platform": "Reddit",
         "community": "PS4Mods",
-        "title": "Playstation 4 Jailbreak help",
+        "title": "Szukam Freddy Fazbear's Pizzeria Simulator [CUSA17984 / CUSA25079] Base v1.00 (PS4 PKG)",
         "score": 2,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yyzfsh/playstation_4_jailbreak_help/",
-        "createdAt": "2027-01-01T17:19:30.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "[UPDATE]Ps5 launcher for ps4 v3.0",
-        "score": 2,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yyy4v3/updateps5_launcher_for_ps4_v30/",
-        "createdAt": "2027-01-01T16:24:33.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Desaparece el cursor cuando quiero instalar algo en OrbisWeb",
-        "score": 2,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yyws0a/desaparece_el_cursor_cuando_quiero_instalar_algo/",
-        "createdAt": "2027-01-01T15:24:51.000Z"
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yz9w74/szukam_freddy_fazbears_pizzeria_simulator/",
+        "createdAt": "2027-01-02T00:54:04.000Z"
       },
       {
         "platform": "Reddit",
@@ -460,6 +484,14 @@
         "score": 2,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yyp7i2/how_do_i_stop_my_games_from_downloading_updates/",
         "createdAt": "2027-01-01T07:57:31.000Z"
+      },
+      {
+        "platform": "Reddit",
+        "community": "PS4Mods",
+        "title": "SSPI fallando",
+        "score": 1,
+        "url": "https://www.reddit.com/r/PS4Mods/comments/1yz9qld/sspi_fallando/",
+        "createdAt": "2027-01-02T00:46:21.000Z"
       },
       {
         "platform": "Reddit",
@@ -476,54 +508,22 @@
         "score": 1,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yz3ui7/how_i_dump_dlc_with_1405_jailbreak/",
         "createdAt": "2027-01-01T20:23:17.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "No breath of the wild port ?",
-        "score": 1,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yz0d3h/no_breath_of_the_wild_port/",
-        "createdAt": "2027-01-01T17:58:22.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Death stranding 2",
-        "score": 1,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yywggr/death_stranding_2/",
-        "createdAt": "2027-01-01T15:09:59.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Want to help Dcord PS4 run on more consoles? Turn on Share logs",
-        "score": 1,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yyu9u7/want_to_help_dcord_ps4_run_on_more_consoles_turn/",
-        "createdAt": "2027-01-01T13:20:45.000Z"
-      },
-      {
-        "platform": "Reddit",
-        "community": "PS4Mods",
-        "title": "Always happens when I install a bigger file",
-        "score": 1,
-        "url": "https://www.reddit.com/r/PS4Mods/comments/1yyswq7/always_happens_when_i_install_a_bigger_file/",
-        "createdAt": "2027-01-01T12:01:11.000Z"
       }
     ],
     "topOverall": {
       "platform": "Reddit",
-      "community": "ps5homebrew",
-      "title": "Happy New ACTION Year! 🎆 ONE ActionSTORE coming: PS1 + PS2 + PS3 + Switch, 19,061 games, FREE — no paywall, ever",
-      "score": 830,
-      "url": "https://www.reddit.com/r/ps5homebrew/comments/1yyqfyw/happy_new_action_year_one_actionstore_coming_ps1/",
-      "createdAt": "2027-01-01T09:18:40.000Z"
+      "community": "ps4homebrew",
+      "title": "Play has no limit",
+      "score": 922,
+      "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyp1w6/play_has_no_limit/",
+      "createdAt": "2027-01-01T07:46:43.000Z"
     },
     "topByCommunity": {
       "ps4homebrew": {
         "platform": "Reddit",
         "community": "ps4homebrew",
         "title": "Play has no limit",
-        "score": 804,
+        "score": 922,
         "url": "https://www.reddit.com/r/ps4homebrew/comments/1yyp1w6/play_has_no_limit/",
         "createdAt": "2027-01-01T07:46:43.000Z"
       },
@@ -531,17 +531,17 @@
         "platform": "Reddit",
         "community": "ps5homebrew",
         "title": "Happy New ACTION Year! 🎆 ONE ActionSTORE coming: PS1 + PS2 + PS3 + Switch, 19,061 games, FREE — no paywall, ever",
-        "score": 830,
+        "score": 894,
         "url": "https://www.reddit.com/r/ps5homebrew/comments/1yyqfyw/happy_new_action_year_one_actionstore_coming_ps1/",
         "createdAt": "2027-01-01T09:18:40.000Z"
       },
       "PS5_Jailbreak": {
         "platform": "Reddit",
         "community": "PS5_Jailbreak",
-        "title": "I've learned my lesson",
-        "score": 515,
-        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yyh9tv/ive_learned_my_lesson/",
-        "createdAt": "2026-12-31T23:52:23.000Z"
+        "title": "Alternative PSN for jailbroken PS5s?",
+        "score": 248,
+        "url": "https://www.reddit.com/r/PS5_Jailbreak/comments/1yyjgq2/alternative_psn_for_jailbroken_ps5s/",
+        "createdAt": "2027-01-01T01:55:50.000Z"
       },
       "PS4Hacks2": null,
       "PS4Jailbreak": null,
@@ -549,7 +549,7 @@
         "platform": "Reddit",
         "community": "PS4Mods",
         "title": "Turned my jailbroken PS4 into a PS5 (Custom UI + GTA VI setup)",
-        "score": 75,
+        "score": 84,
         "url": "https://www.reddit.com/r/PS4Mods/comments/1yys27f/turned_my_jailbroken_ps4_into_a_ps5_custom_ui_gta/",
         "createdAt": "2027-01-01T11:06:41.000Z"
       }
